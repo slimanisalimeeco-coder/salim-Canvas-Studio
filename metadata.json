@@ -1,0 +1,6 @@
+{
+  "name": "RustCanvas Studio",
+  "description": "مساحة عمل إبداعية ثلاثية الأبعاد ورسوميات توليدية مستوحاة من Unreal Canvas ومبنية بمعمارية لغة Rust (eframe + wgpu + MCP) مع وكيل ذكاء اصطناعي ومتتبع مسارات التوليد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

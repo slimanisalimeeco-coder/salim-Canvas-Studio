@@ -1,0 +1,361 @@
+{
+  "studio": "Saql | صَقْل",
+  "renderer": "native C++17 procedural mesh & PBR software rasterizer",
+  "imageGeneratorsUsed": 0,
+  "products": [
+    {
+      "id": "chronograph",
+      "nameAr": "ساعة صَقْل الكرونوغراف",
+      "nameEn": "Saql Chronograph Mk.I",
+      "categoryAr": "ساعات ميكانيكية",
+      "categoryEn": "Horology",
+      "priceUsd": 1480,
+      "summaryAr": "هيكل مخروط بالخراطة الرقمية مع إطار مائل وزجاج محدّب وتفاصيل قرص ثلاثية الأبعاد مصيّرة بالكامل بلغة C++.",
+      "summaryEn": "Lathe-turned architectural case with beveled bezel, recessed dial, radial indices, sculpted hands, and domed sapphire crystal.",
+      "defaultFinish": "obsidian_brass",
+      "finishes": [
+        {
+          "id": "obsidian_brass",
+          "nameAr": "سبج ونحاس مصقول",
+          "nameEn": "Obsidian Brass",
+          "bodyColor": [0.10, 0.11, 0.13],
+          "accentColor": [0.85, 0.65, 0.28],
+          "detailColor": [0.92, 0.88, 0.78],
+          "metalness": 0.88,
+          "roughness": 0.26,
+          "bgTop": [0.06, 0.07, 0.10],
+          "bgBottom": [0.02, 0.025, 0.04],
+          "swatchHex": "#D9A648"
+        },
+        {
+          "id": "brushed_titanium",
+          "nameAr": "تيتانيوم مصقول",
+          "nameEn": "Brushed Titanium",
+          "bodyColor": [0.64, 0.68, 0.73],
+          "accentColor": [0.22, 0.62, 0.88],
+          "detailColor": [0.95, 0.97, 1.00],
+          "metalness": 0.92,
+          "roughness": 0.30,
+          "bgTop": [0.09, 0.11, 0.15],
+          "bgBottom": [0.03, 0.04, 0.06],
+          "swatchHex": "#A3AEBA"
+        },
+        {
+          "id": "emerald_steel",
+          "nameAr": "فولاذ زمردي",
+          "nameEn": "Emerald Steel",
+          "bodyColor": [0.07, 0.28, 0.24],
+          "accentColor": [0.82, 0.74, 0.56],
+          "detailColor": [0.94, 0.96, 0.92],
+          "metalness": 0.80,
+          "roughness": 0.24,
+          "bgTop": [0.04, 0.09, 0.08],
+          "bgBottom": [0.015, 0.03, 0.03],
+          "swatchHex": "#146152"
+        }
+      ]
+    },
+    {
+      "id": "kettle",
+      "nameAr": "إبريق صَقْل المعماري",
+      "nameEn": "Saql Architectural Kettle",
+      "categoryAr": "أدوات القهوة",
+      "categoryEn": "Pour-Over Vessel",
+      "priceUsd": 340,
+      "summaryAr": "جسم مغزلي منحوت مع فوهة سكب دقيقة ومقبض قوسي متوازن وغطاء متدرّج بمقبض خراطة.",
+      "summaryEn": "Spun hourglass vessel with tapered gooseneck spout, arched structural handle, and stepped finial lid.",
+      "defaultFinish": "matte_basalt",
+      "finishes": [
+        {
+          "id": "matte_basalt",
+          "nameAr": "بازلت مطفي ونحاس",
+          "nameEn": "Matte Basalt",
+          "bodyColor": [0.13, 0.13, 0.15],
+          "accentColor": [0.76, 0.48, 0.28],
+          "detailColor": [0.22, 0.16, 0.12],
+          "metalness": 0.45,
+          "roughness": 0.52,
+          "bgTop": [0.08, 0.075, 0.085],
+          "bgBottom": [0.025, 0.025, 0.03],
+          "swatchHex": "#C27A47"
+        },
+        {
+          "id": "ivory_ceramic",
+          "nameAr": "خزف عاجي",
+          "nameEn": "Ivory Ceramic",
+          "bodyColor": [0.87, 0.84, 0.78],
+          "accentColor": [0.58, 0.42, 0.24],
+          "detailColor": [0.24, 0.20, 0.16],
+          "metalness": 0.12,
+          "roughness": 0.28,
+          "bgTop": [0.13, 0.12, 0.11],
+          "bgBottom": [0.05, 0.045, 0.04],
+          "swatchHex": "#DED6C7"
+        },
+        {
+          "id": "cobalt_anodized",
+          "nameAr": "كوبالت مؤكسد",
+          "nameEn": "Cobalt Anodized",
+          "bodyColor": [0.12, 0.24, 0.48],
+          "accentColor": [0.84, 0.86, 0.90],
+          "detailColor": [0.08, 0.14, 0.26],
+          "metalness": 0.82,
+          "roughness": 0.30,
+          "bgTop": [0.05, 0.08, 0.14],
+          "bgBottom": [0.02, 0.03, 0.06],
+          "swatchHex": "#1F3D7A"
+        }
+      ]
+    },
+    {
+      "id": "speaker",
+      "nameAr": "سمّاعة صَقْل الصامتة",
+      "nameEn": "Saql Acoustic Monolith",
+      "categoryAr": "صوتيات",
+      "categoryEn": "Acoustics",
+      "priceUsd": 890,
+      "summaryAr": "صندوق معماري مشطوف الحواف مع موجّهي صوت متداخلي المخروط وقرص تحكم نحاسي وقواعد عزل.",
+      "summaryEn": "Chamfered acoustic enclosure with concentric dual waveguides, machined rotary dial, and isolation feet.",
+      "defaultFinish": "graphite_gold",
+      "finishes": [
+        {
+          "id": "graphite_gold",
+          "nameAr": "غرافيت وذهب",
+          "nameEn": "Graphite Gold",
+          "bodyColor": [0.14, 0.15, 0.17],
+          "accentColor": [0.86, 0.67, 0.32],
+          "detailColor": [0.07, 0.075, 0.085],
+          "metalness": 0.72,
+          "roughness": 0.38,
+          "bgTop": [0.07, 0.08, 0.10],
+          "bgBottom": [0.025, 0.03, 0.04],
+          "swatchHex": "#DBAB52"
+        },
+        {
+          "id": "silver_studio",
+          "nameAr": "فضي استوديو",
+          "nameEn": "Studio Silver",
+          "bodyColor": [0.72, 0.74, 0.78],
+          "accentColor": [0.16, 0.18, 0.22],
+          "detailColor": [0.92, 0.45, 0.22],
+          "metalness": 0.88,
+          "roughness": 0.28,
+          "bgTop": [0.09, 0.10, 0.13],
+          "bgBottom": [0.03, 0.035, 0.05],
+          "swatchHex": "#B8BDC7"
+        },
+        {
+          "id": "terracotta_noir",
+          "nameAr": "طيني داكن",
+          "nameEn": "Terracotta Noir",
+          "bodyColor": [0.56, 0.26, 0.18],
+          "accentColor": [0.88, 0.76, 0.56],
+          "detailColor": [0.10, 0.08, 0.07],
+          "metalness": 0.35,
+          "roughness": 0.50,
+          "bgTop": [0.10, 0.06, 0.05],
+          "bgBottom": [0.035, 0.02, 0.02],
+          "swatchHex": "#8F422E"
+        }
+      ]
+    },
+    {
+      "id": "flacon",
+      "nameAr": "قارورة صَقْل المعمارية",
+      "nameEn": "Saql Faceted Flacon",
+      "categoryAr": "عطور",
+      "categoryEn": "Fragrance",
+      "priceUsd": 225,
+      "summaryAr": "زجاج مضلّع من اثني عشر وجهاً مع عنق متدرّج وسدادة هندسية ثقيلة بلمعة مصيّرة فيزيائياً.",
+      "summaryEn": "Twelve-faceted architectural decanter with stepped collar ring and weighted geometric cap.",
+      "defaultFinish": "amber_obsidian",
+      "finishes": [
+        {
+          "id": "amber_obsidian",
+          "nameAr": "عنبر وسبج",
+          "nameEn": "Amber Obsidian",
+          "bodyColor": [0.76, 0.42, 0.12],
+          "accentColor": [0.09, 0.09, 0.11],
+          "detailColor": [0.94, 0.78, 0.42],
+          "metalness": 0.42,
+          "roughness": 0.14,
+          "bgTop": [0.11, 0.07, 0.04],
+          "bgBottom": [0.03, 0.02, 0.015],
+          "swatchHex": "#C26B1F"
+        },
+        {
+          "id": "glacier_chrome",
+          "nameAr": "جليد وكروم",
+          "nameEn": "Glacier Chrome",
+          "bodyColor": [0.46, 0.72, 0.84],
+          "accentColor": [0.78, 0.82, 0.88],
+          "detailColor": [0.94, 0.98, 1.00],
+          "metalness": 0.55,
+          "roughness": 0.12,
+          "bgTop": [0.05, 0.09, 0.13],
+          "bgBottom": [0.02, 0.035, 0.05],
+          "swatchHex": "#75B8D6"
+        },
+        {
+          "id": "rose_bronze",
+          "nameAr": "برونز وردي",
+          "nameEn": "Rose Bronze",
+          "bodyColor": [0.72, 0.42, 0.44],
+          "accentColor": [0.80, 0.60, 0.44],
+          "detailColor": [0.96, 0.86, 0.82],
+          "metalness": 0.62,
+          "roughness": 0.16,
+          "bgTop": [0.11, 0.06, 0.07],
+          "bgBottom": [0.035, 0.02, 0.025],
+          "swatchHex": "#B86B70"
+        }
+      ]
+    },
+    {
+      "id": "lamp",
+      "nameAr": "مصباح صَقْل المعماري",
+      "nameEn": "Saql Cantilever Lamp",
+      "categoryAr": "إضاءة وديكور",
+      "categoryEn": "Lighting",
+      "priceUsd": 520,
+      "summaryAr": "قاعدة حجرية متدرّجة مع ذراع منحنية من النحاس ومظلة مخروطية مخروطة بالخراطة الرقمية ومشتّت ضوء أوبال.",
+      "summaryEn": "Stepped architectural plinth, swept brass cantilever arm, spun conical shade, and satin opal diffuser dome.",
+      "defaultFinish": "obsidian_brass",
+      "finishes": [
+        {
+          "id": "obsidian_brass",
+          "nameAr": "سبج ونحاس دافئ",
+          "nameEn": "Obsidian Brass",
+          "bodyColor": [0.11, 0.11, 0.13],
+          "accentColor": [0.86, 0.66, 0.30],
+          "detailColor": [0.98, 0.90, 0.72],
+          "metalness": 0.62,
+          "roughness": 0.32,
+          "bgTop": [0.09, 0.08, 0.06],
+          "bgBottom": [0.025, 0.022, 0.02],
+          "swatchHex": "#DCA84D"
+        },
+        {
+          "id": "linen_bronze",
+          "nameAr": "كتان وبرونز",
+          "nameEn": "Linen Bronze",
+          "bodyColor": [0.84, 0.80, 0.73],
+          "accentColor": [0.56, 0.38, 0.22],
+          "detailColor": [1.00, 0.94, 0.80],
+          "metalness": 0.22,
+          "roughness": 0.44,
+          "bgTop": [0.12, 0.11, 0.09],
+          "bgBottom": [0.04, 0.036, 0.03],
+          "swatchHex": "#D6CCBA"
+        },
+        {
+          "id": "forest_gold",
+          "nameAr": "أخضر غابات وذهب",
+          "nameEn": "Forest Gold",
+          "bodyColor": [0.08, 0.24, 0.19],
+          "accentColor": [0.85, 0.72, 0.42],
+          "detailColor": [0.99, 0.93, 0.78],
+          "metalness": 0.55,
+          "roughness": 0.30,
+          "bgTop": [0.04, 0.08, 0.07],
+          "bgBottom": [0.015, 0.03, 0.025],
+          "swatchHex": "#163D30"
+        }
+      ]
+    },
+    {
+      "id": "eyewear",
+      "nameAr": "نظارات صَقْل الهندسية",
+      "nameEn": "Saql Sculpted Frames",
+      "categoryAr": "أزياء ونظارات",
+      "categoryEn": "Eyewear",
+      "priceUsd": 295,
+      "summaryAr": "إطاران هندسيان منحوتان بجسر معدني مزدوج وأذرع متوازنة ومفصلات دقيقة وعدسات داكنة مصيّرة بلغة C++.",
+      "summaryEn": "Beveled squircle architectural frames with double machined bridge, balanced temples, and tinted optical lenses.",
+      "defaultFinish": "tortoise_gold",
+      "finishes": [
+        {
+          "id": "tortoise_gold",
+          "nameAr": "عنبر داكن وذهب",
+          "nameEn": "Amber Tortoise",
+          "bodyColor": [0.22, 0.12, 0.07],
+          "accentColor": [0.86, 0.68, 0.34],
+          "detailColor": [0.16, 0.19, 0.22],
+          "metalness": 0.38,
+          "roughness": 0.18,
+          "bgTop": [0.10, 0.07, 0.05],
+          "bgBottom": [0.03, 0.02, 0.018],
+          "swatchHex": "#8C5835"
+        },
+        {
+          "id": "matte_slate",
+          "nameAr": "أردوازي مطفي",
+          "nameEn": "Matte Slate",
+          "bodyColor": [0.15, 0.17, 0.20],
+          "accentColor": [0.76, 0.80, 0.86],
+          "detailColor": [0.12, 0.24, 0.34],
+          "metalness": 0.58,
+          "roughness": 0.42,
+          "bgTop": [0.07, 0.09, 0.12],
+          "bgBottom": [0.02, 0.03, 0.045],
+          "swatchHex": "#4B5663"
+        },
+        {
+          "id": "crystal_sand",
+          "nameAr": "رملي شفاف وكروم",
+          "nameEn": "Crystal Sand",
+          "bodyColor": [0.78, 0.72, 0.62],
+          "accentColor": [0.82, 0.84, 0.88],
+          "detailColor": [0.36, 0.26, 0.18],
+          "metalness": 0.25,
+          "roughness": 0.14,
+          "bgTop": [0.11, 0.10, 0.09],
+          "bgBottom": [0.04, 0.036, 0.032],
+          "swatchHex": "#C7B89E"
+        }
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "hero",
+      "labelAr": "زاوية البطل",
+      "labelEn": "Hero",
+      "width": 640,
+      "height": 420,
+      "eye": [2.4, 1.75, 2.8],
+      "target": [0.0, 0.1, 0.0],
+      "fovDeg": 36
+    },
+    {
+      "id": "detail",
+      "labelAr": "تفصيل مقرب",
+      "labelEn": "Detail",
+      "width": 480,
+      "height": 340,
+      "eye": [1.35, 1.05, 1.55],
+      "target": [0.0, 0.2, 0.0],
+      "fovDeg": 32
+    },
+    {
+      "id": "profile",
+      "labelAr": "زاوية جانبية",
+      "labelEn": "Profile",
+      "width": 480,
+      "height": 340,
+      "eye": [3.2, 0.55, 0.35],
+      "target": [0.0, 0.05, 0.0],
+      "fovDeg": 34
+    },
+    {
+      "id": "thumb",
+      "labelAr": "مصغّرة",
+      "labelEn": "Thumbnail",
+      "width": 240,
+      "height": 180,
+      "eye": [2.25, 1.55, 2.55],
+      "target": [0.0, 0.1, 0.0],
+      "fovDeg": 36
+    }
+  ]
+}

@@ -1,0 +1,3290 @@
+[
+  {
+    "id": "slate_phone",
+    "nameAr": "\u0647\u0627\u062a\u0641 \u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645 \u0628\u0631\u0648",
+    "nameEn": "Titanium Monolith Phone",
+    "categoryAr": "\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0627\u062a \u0630\u0643\u064a\u0629",
+    "categoryEn": "Smart Hardware",
+    "priceUsd": 1190,
+    "summaryAr": "\u0647\u064a\u0643\u0644 \u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645 \u0641\u0627\u0626\u0642 \u0627\u0644\u0646\u062d\u0627\u0641\u0629 \u0645\u0639 \u062c\u0632\u064a\u0631\u0629 \u0643\u0627\u0645\u064a\u0631\u0627 \u062b\u0644\u0627\u062b\u064a\u0629 \u0627\u0644\u0639\u062f\u0633\u0627\u062a \u0628\u0632\u062c\u0627\u062c \u0633\u0627\u0641\u064a\u0631 \u0648\u062d\u0648\u0627\u0641 \u0645\u0634\u0637\u0648\u0641\u0629.",
+    "summaryEn": "Ultra-thin beveled titanium slab featuring a triple sapphire camera array and flush display.",
+    "defaultFinish": "desert_titanium",
+    "meshUrl": "/api/saql/media/meshes/slate_phone.json",
+    "vertexCount": 1840,
+    "triangleCount": 2592,
+    "meshSha256": "b011003f806320a0",
+    "finishes": [
+      {
+        "id": "desert_titanium",
+        "nameAr": "\u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645 \u0635\u062d\u0631\u0627\u0648\u064a",
+        "nameEn": "Desert Titanium",
+        "bodyColor": [
+          0.72,
+          0.62,
+          0.5
+        ],
+        "accentColor": [
+          0.88,
+          0.72,
+          0.44
+        ],
+        "detailColor": [
+          0.14,
+          0.22,
+          0.36
+        ],
+        "metalness": 0.85,
+        "roughness": 0.2,
+        "bgTop": [
+          0.15,
+          0.13,
+          0.12
+        ],
+        "bgBottom": [
+          0.03,
+          0.025,
+          0.022
+        ],
+        "swatchHex": "#B89E80"
+      },
+      {
+        "id": "black_titanium",
+        "nameAr": "\u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645 \u0623\u0633\u0648\u062f",
+        "nameEn": "Black Titanium",
+        "bodyColor": [
+          0.09,
+          0.095,
+          0.11
+        ],
+        "accentColor": [
+          0.32,
+          0.34,
+          0.38
+        ],
+        "detailColor": [
+          0.12,
+          0.2,
+          0.36
+        ],
+        "metalness": 0.88,
+        "roughness": 0.22,
+        "bgTop": [
+          0.11,
+          0.12,
+          0.16
+        ],
+        "bgBottom": [
+          0.02,
+          0.022,
+          0.03
+        ],
+        "swatchHex": "#17181C"
+      },
+      {
+        "id": "arctic_silver",
+        "nameAr": "\u0641\u0636\u064a \u062c\u0644\u064a\u062f\u064a",
+        "nameEn": "Arctic Silver",
+        "bodyColor": [
+          0.82,
+          0.85,
+          0.89
+        ],
+        "accentColor": [
+          0.64,
+          0.7,
+          0.78
+        ],
+        "detailColor": [
+          0.16,
+          0.26,
+          0.44
+        ],
+        "metalness": 0.9,
+        "roughness": 0.18,
+        "bgTop": [
+          0.1,
+          0.14,
+          0.2
+        ],
+        "bgBottom": [
+          0.02,
+          0.03,
+          0.045
+        ],
+        "swatchHex": "#D1D9E3"
+      }
+    ],
+    "renderedViews": {
+      "desert_titanium": {
+        "thumb": "/api/saql/media/assets/slate_phone__desert_titanium__thumb.png",
+        "profile": "/api/saql/media/assets/slate_phone__desert_titanium__profile.png",
+        "detail": "/api/saql/media/assets/slate_phone__desert_titanium__detail.png",
+        "hero": "/api/saql/media/assets/slate_phone__desert_titanium__hero.png"
+      },
+      "black_titanium": {
+        "hero": "/api/saql/media/assets/slate_phone__black_titanium__hero.png",
+        "thumb": "/api/saql/media/assets/slate_phone__black_titanium__thumb.png",
+        "profile": "/api/saql/media/assets/slate_phone__black_titanium__profile.png",
+        "detail": "/api/saql/media/assets/slate_phone__black_titanium__detail.png"
+      },
+      "arctic_silver": {
+        "thumb": "/api/saql/media/assets/slate_phone__arctic_silver__thumb.png",
+        "hero": "/api/saql/media/assets/slate_phone__arctic_silver__hero.png",
+        "detail": "/api/saql/media/assets/slate_phone__arctic_silver__detail.png",
+        "profile": "/api/saql/media/assets/slate_phone__arctic_silver__profile.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "slate_phone",
+        "finishId": "desert_titanium",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/slate_phone__desert_titanium__thumb.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 320,
+        "height": 240,
+        "bytes": 30589,
+        "sha256": "a79c2973ca570ae6"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "desert_titanium",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/slate_phone__desert_titanium__profile.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 60608,
+        "sha256": "10dd57eb7ddabcb5"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "desert_titanium",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/slate_phone__desert_titanium__detail.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 73563,
+        "sha256": "56cf92785d0f9ce4"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "desert_titanium",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/slate_phone__desert_titanium__hero.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 67818,
+        "sha256": "c4032aa03532877c"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "black_titanium",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/slate_phone__black_titanium__hero.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 41647,
+        "sha256": "0a7ebc2c20d87955"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "black_titanium",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/slate_phone__black_titanium__thumb.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 320,
+        "height": 240,
+        "bytes": 19407,
+        "sha256": "8834c0d2317f9e1c"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "black_titanium",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/slate_phone__black_titanium__profile.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 41486,
+        "sha256": "09c546624ef1df3c"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "black_titanium",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/slate_phone__black_titanium__detail.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 44383,
+        "sha256": "692275c9edef3908"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "arctic_silver",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/slate_phone__arctic_silver__thumb.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 320,
+        "height": 240,
+        "bytes": 36082,
+        "sha256": "44975afaff3bebaa"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "arctic_silver",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/slate_phone__arctic_silver__hero.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 79586,
+        "sha256": "d378ff492a56a0e8"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "arctic_silver",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/slate_phone__arctic_silver__detail.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 85979,
+        "sha256": "ac0d84334672152c"
+      },
+      {
+        "productId": "slate_phone",
+        "finishId": "arctic_silver",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/slate_phone__arctic_silver__profile.png",
+        "source": "saql/ai_synth.cpp::slate_phone",
+        "width": 640,
+        "height": 420,
+        "bytes": 71776,
+        "sha256": "1a36ae07291b2b37"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Titanium Monolith Phone (slate_phone)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_slate_phone() {\n  Mesh m;\n  { // Primitive #1 (BBOX, material slot 0)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.360f, 0.720f, 0.048f}, 0.055f, 0);\n    m.appendTransformed(sub, {0.000f, 0.720f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (BBOX, material slot 1)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.340f, 0.700f, 0.020f}, 0.040f, 1);\n    m.appendTransformed(sub, {0.000f, 0.720f, -0.052f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (BBOX, material slot 1)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.160f, 0.170f, 0.025f}, 0.035f, 1);\n    m.appendTransformed(sub, {-0.140f, 1.180f, 0.060f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (CYL, material slot 2)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.000f, 0.032f}, 0.065f, 0.062f, 28, 2);\n    m.appendTransformed(sub, {-0.210f, 1.260f, 0.075f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (CYL, material slot 2)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.000f, 0.032f}, 0.065f, 0.062f, 28, 2);\n    m.appendTransformed(sub, {-0.210f, 1.100f, 0.075f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #6 (CYL, material slot 2)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.000f, 0.032f}, 0.065f, 0.062f, 28, 2);\n    m.appendTransformed(sub, {-0.070f, 1.180f, 0.075f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #7 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.026f, 0.026f, 0.020f}, 12, 20, 3);\n    m.appendTransformed(sub, {-0.070f, 1.300f, 0.088f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #8 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, -0.090f, 0.000f}, {0.000f, 0.090f, 0.000f}, 0.015f, 0.015f, 12, 1);\n    m.appendTransformed(sub, {0.370f, 0.940f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:53:01.948Z",
+    "matType": 0
+  },
+  {
+    "id": "candle_atelier",
+    "nameAr": "\u0634\u0645\u0639\u0629 \u0639\u0637\u0631\u064a\u0629 \u0628\u063a\u0637\u0627\u0621 \u0646\u062d\u0627\u0633\u064a",
+    "nameEn": "Atelier Scented Candle",
+    "categoryAr": "\u0639\u0637\u0648\u0631 \u0645\u0646\u0632\u0644\u064a\u0629",
+    "categoryEn": "Home Fragrance",
+    "priceUsd": 110,
+    "summaryAr": "\u0625\u0646\u0627\u0621 \u062b\u0642\u064a\u0644 \u0645\u0635\u0642\u0648\u0644 \u0628\u0642\u0644\u0628 \u0634\u0645\u0639\u064a \u062f\u0627\u0641\u0626 \u0648\u0644\u0647\u0628 \u0645\u062a\u0648\u0647\u062c \u0645\u0639 \u063a\u0637\u0627\u0621 \u0646\u062d\u0627\u0633\u064a \u0635\u0644\u0628 \u0645\u0631\u062a\u0643\u0632 \u0628\u062c\u0627\u0646\u0628\u0647.",
+    "summaryEn": "Heavy turned vessel holding warm luminous wax with a solid machined brass resting lid.",
+    "defaultFinish": "amber_noir",
+    "meshUrl": "/api/saql/media/meshes/candle_atelier.json",
+    "vertexCount": 1976,
+    "triangleCount": 2888,
+    "meshSha256": "88d3c1fabdf3a694",
+    "finishes": [
+      {
+        "id": "amber_noir",
+        "nameAr": "\u0639\u0646\u0628\u0631 \u062f\u0627\u0643\u0646",
+        "nameEn": "Amber Noir",
+        "bodyColor": [
+          0.08,
+          0.09,
+          0.11
+        ],
+        "accentColor": [
+          0.88,
+          0.68,
+          0.3
+        ],
+        "detailColor": [
+          0.98,
+          0.74,
+          0.32
+        ],
+        "metalness": 0.38,
+        "roughness": 0.22,
+        "bgTop": [
+          0.14,
+          0.11,
+          0.08
+        ],
+        "bgBottom": [
+          0.025,
+          0.02,
+          0.015
+        ],
+        "swatchHex": "#14171C"
+      },
+      {
+        "id": "alabaster_gold",
+        "nameAr": "\u0623\u0644\u0627\u0628\u0627\u0633\u062a\u0631 \u0648\u0630\u0647\u0628",
+        "nameEn": "Alabaster Gold",
+        "bodyColor": [
+          0.88,
+          0.84,
+          0.78
+        ],
+        "accentColor": [
+          0.86,
+          0.68,
+          0.34
+        ],
+        "detailColor": [
+          0.98,
+          0.8,
+          0.42
+        ],
+        "metalness": 0.1,
+        "roughness": 0.34,
+        "bgTop": [
+          0.16,
+          0.14,
+          0.11
+        ],
+        "bgBottom": [
+          0.035,
+          0.028,
+          0.022
+        ],
+        "swatchHex": "#E0D6C7"
+      },
+      {
+        "id": "cedar_emerald",
+        "nameAr": "\u0623\u0631\u0632 \u0648\u0632\u0645\u0631\u0651\u062f",
+        "nameEn": "Cedar Emerald",
+        "bodyColor": [
+          0.06,
+          0.26,
+          0.2
+        ],
+        "accentColor": [
+          0.85,
+          0.65,
+          0.3
+        ],
+        "detailColor": [
+          0.96,
+          0.72,
+          0.34
+        ],
+        "metalness": 0.32,
+        "roughness": 0.2,
+        "bgTop": [
+          0.06,
+          0.14,
+          0.11
+        ],
+        "bgBottom": [
+          0.015,
+          0.028,
+          0.022
+        ],
+        "swatchHex": "#0F4233"
+      }
+    ],
+    "renderedViews": {
+      "amber_noir": {
+        "thumb": "/api/saql/media/assets/candle_atelier__amber_noir__thumb.png",
+        "profile": "/api/saql/media/assets/candle_atelier__amber_noir__profile.png",
+        "hero": "/api/saql/media/assets/candle_atelier__amber_noir__hero.png",
+        "detail": "/api/saql/media/assets/candle_atelier__amber_noir__detail.png"
+      },
+      "alabaster_gold": {
+        "hero": "/api/saql/media/assets/candle_atelier__alabaster_gold__hero.png",
+        "thumb": "/api/saql/media/assets/candle_atelier__alabaster_gold__thumb.png",
+        "profile": "/api/saql/media/assets/candle_atelier__alabaster_gold__profile.png",
+        "detail": "/api/saql/media/assets/candle_atelier__alabaster_gold__detail.png"
+      },
+      "cedar_emerald": {
+        "hero": "/api/saql/media/assets/candle_atelier__cedar_emerald__hero.png",
+        "thumb": "/api/saql/media/assets/candle_atelier__cedar_emerald__thumb.png",
+        "profile": "/api/saql/media/assets/candle_atelier__cedar_emerald__profile.png",
+        "detail": "/api/saql/media/assets/candle_atelier__cedar_emerald__detail.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "candle_atelier",
+        "finishId": "amber_noir",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/candle_atelier__amber_noir__thumb.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 320,
+        "height": 240,
+        "bytes": 35993,
+        "sha256": "1a27a41dccdfc54b"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "amber_noir",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/candle_atelier__amber_noir__profile.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 70594,
+        "sha256": "d2b72a3c3f82e827"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "amber_noir",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/candle_atelier__amber_noir__hero.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 82225,
+        "sha256": "ad51caffd25cf74e"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "alabaster_gold",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/candle_atelier__alabaster_gold__hero.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 86257,
+        "sha256": "9ed4627fe9e2559d"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "amber_noir",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/candle_atelier__amber_noir__detail.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 92086,
+        "sha256": "a248044d1f618d06"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "alabaster_gold",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/candle_atelier__alabaster_gold__thumb.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 320,
+        "height": 240,
+        "bytes": 38164,
+        "sha256": "b4f23e97d38167d3"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "alabaster_gold",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/candle_atelier__alabaster_gold__profile.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 69661,
+        "sha256": "72df5755d7e8f48f"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "alabaster_gold",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/candle_atelier__alabaster_gold__detail.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 106797,
+        "sha256": "31c89260e586a374"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "cedar_emerald",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/candle_atelier__cedar_emerald__hero.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 91957,
+        "sha256": "ca5edef6cf5a038e"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "cedar_emerald",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/candle_atelier__cedar_emerald__thumb.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 320,
+        "height": 240,
+        "bytes": 39990,
+        "sha256": "4a16ffbd8f845076"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "cedar_emerald",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/candle_atelier__cedar_emerald__profile.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 75211,
+        "sha256": "8edc6fc9175282e6"
+      },
+      {
+        "productId": "candle_atelier",
+        "finishId": "cedar_emerald",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/candle_atelier__cedar_emerald__detail.png",
+        "source": "saql/ai_synth.cpp::candle_atelier",
+        "width": 640,
+        "height": 420,
+        "bytes": 105277,
+        "sha256": "a74dd3a9c58d97f2"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Atelier Scented Candle (candle_atelier)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_candle_atelier() {\n  Mesh m;\n  { // Primitive #1 (LATHE, material slot 0)\n    Mesh sub;\n    addLatheLocal(sub, {{0.400f, 0.000f}, {0.440f, 0.080f}, {0.460f, 0.620f}, {0.450f, 0.720f}, {0.390f, 0.720f}, {0.390f, 0.600f}}, 48, 0, true);\n    m.appendTransformed(sub, {-0.220f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.425f, 0.028f, 360.0f, 44, 14, 1);\n    m.appendTransformed(sub, {-0.220f, 0.720f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (CYL, material slot 2)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.070f, 0.000f}, 0.390f, 0.390f, 36, 2);\n    m.appendTransformed(sub, {-0.220f, 0.560f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (CYL, material slot 0)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.080f, 0.000f}, 0.015f, 0.012f, 12, 0);\n    m.appendTransformed(sub, {-0.220f, 0.630f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.052f, 0.110f, 0.052f}, 14, 22, 3);\n    m.appendTransformed(sub, {-0.220f, 0.780f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #6 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, -0.040f, 0.000f}, {0.000f, 0.040f, 0.000f}, 0.420f, 0.420f, 44, 1);\n    m.appendTransformed(sub, {0.460f, 0.240f, -0.060f}, {0.0f, 0.0f, 62.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:53:00.780Z",
+    "matType": 5
+  },
+  {
+    "id": "studio_headphones",
+    "nameAr": "\u0633\u0645\u0627\u0639\u0627\u062a \u0627\u0633\u062a\u0648\u062f\u064a\u0648 H4",
+    "nameEn": "Studio Headphones H4",
+    "categoryAr": "\u0635\u0648\u062a\u064a\u0627\u062a \u0641\u0627\u062e\u0631\u0629",
+    "categoryEn": "Precision Audio",
+    "priceUsd": 540,
+    "summaryAr": "\u0642\u0648\u0633 \u0631\u0623\u0633 \u0645\u0646\u062d\u0646\u064d \u0628\u0633\u0644\u0627\u0633\u0629 \u0645\u0639 \u0648\u0633\u0627\u0626\u062f \u0647\u0648\u0627\u0626\u064a\u0629 \u062f\u0627\u0626\u0631\u064a\u0629 \u0648\u0623\u063a\u0637\u064a\u0629 \u0623\u0644\u0648\u0645\u0646\u064a\u0648\u0645 \u0645\u0624\u0643\u0633\u062f \u0628\u062d\u0644\u0642\u0627\u062a \u0646\u062d\u0627\u0633\u064a\u0629.",
+    "summaryEn": "Sculpted Catmull-Rom headband with plush acoustic ear cushions and brass driver rings.",
+    "defaultFinish": "graphite_gold",
+    "meshUrl": "/api/saql/media/meshes/studio_headphones.json",
+    "vertexCount": 5987,
+    "triangleCount": 10496,
+    "meshSha256": "0a701b642e37ab2f",
+    "finishes": [
+      {
+        "id": "graphite_gold",
+        "nameAr": "\u063a\u0631\u0627\u0641\u064a\u062a \u0648\u0630\u0647\u0628",
+        "nameEn": "Graphite Gold",
+        "bodyColor": [
+          0.12,
+          0.13,
+          0.16
+        ],
+        "accentColor": [
+          0.86,
+          0.66,
+          0.3
+        ],
+        "detailColor": [
+          0.22,
+          0.22,
+          0.24
+        ],
+        "metalness": 0.72,
+        "roughness": 0.26,
+        "bgTop": [
+          0.11,
+          0.13,
+          0.17
+        ],
+        "bgBottom": [
+          0.02,
+          0.024,
+          0.035
+        ],
+        "swatchHex": "#1F2129"
+      },
+      {
+        "id": "sand_aluminum",
+        "nameAr": "\u0631\u0645\u0644\u064a \u0648\u0623\u0644\u0648\u0645\u0646\u064a\u0648\u0645",
+        "nameEn": "Sand Aluminum",
+        "bodyColor": [
+          0.78,
+          0.73,
+          0.66
+        ],
+        "accentColor": [
+          0.78,
+          0.8,
+          0.84
+        ],
+        "detailColor": [
+          0.46,
+          0.4,
+          0.35
+        ],
+        "metalness": 0.65,
+        "roughness": 0.24,
+        "bgTop": [
+          0.15,
+          0.14,
+          0.13
+        ],
+        "bgBottom": [
+          0.03,
+          0.028,
+          0.024
+        ],
+        "swatchHex": "#C7BAA8"
+      },
+      {
+        "id": "forest_copper",
+        "nameAr": "\u0623\u062e\u0636\u0631 \u063a\u0627\u0628\u0627\u062a \u0648\u0646\u062d\u0627\u0633",
+        "nameEn": "Forest Copper",
+        "bodyColor": [
+          0.07,
+          0.22,
+          0.18
+        ],
+        "accentColor": [
+          0.78,
+          0.5,
+          0.3
+        ],
+        "detailColor": [
+          0.14,
+          0.2,
+          0.17
+        ],
+        "metalness": 0.58,
+        "roughness": 0.26,
+        "bgTop": [
+          0.06,
+          0.13,
+          0.11
+        ],
+        "bgBottom": [
+          0.015,
+          0.028,
+          0.024
+        ],
+        "swatchHex": "#12382E"
+      }
+    ],
+    "renderedViews": {
+      "graphite_gold": {
+        "thumb": "/api/saql/media/assets/studio_headphones__graphite_gold__thumb.png",
+        "profile": "/api/saql/media/assets/studio_headphones__graphite_gold__profile.png",
+        "hero": "/api/saql/media/assets/studio_headphones__graphite_gold__hero.png",
+        "detail": "/api/saql/media/assets/studio_headphones__graphite_gold__detail.png"
+      },
+      "sand_aluminum": {
+        "hero": "/api/saql/media/assets/studio_headphones__sand_aluminum__hero.png",
+        "thumb": "/api/saql/media/assets/studio_headphones__sand_aluminum__thumb.png",
+        "profile": "/api/saql/media/assets/studio_headphones__sand_aluminum__profile.png",
+        "detail": "/api/saql/media/assets/studio_headphones__sand_aluminum__detail.png"
+      },
+      "forest_copper": {
+        "hero": "/api/saql/media/assets/studio_headphones__forest_copper__hero.png",
+        "thumb": "/api/saql/media/assets/studio_headphones__forest_copper__thumb.png",
+        "detail": "/api/saql/media/assets/studio_headphones__forest_copper__detail.png",
+        "profile": "/api/saql/media/assets/studio_headphones__forest_copper__profile.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "studio_headphones",
+        "finishId": "graphite_gold",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/studio_headphones__graphite_gold__thumb.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 320,
+        "height": 240,
+        "bytes": 35626,
+        "sha256": "c212d3266a291180"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "graphite_gold",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/studio_headphones__graphite_gold__profile.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 76453,
+        "sha256": "dc11a8f19c7a9f4c"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "graphite_gold",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/studio_headphones__graphite_gold__hero.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 82514,
+        "sha256": "32f738272feb0b3c"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "graphite_gold",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/studio_headphones__graphite_gold__detail.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 92173,
+        "sha256": "cc4a97bb72f35937"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "sand_aluminum",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/studio_headphones__sand_aluminum__hero.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 95643,
+        "sha256": "96f2769be6ff203b"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "sand_aluminum",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/studio_headphones__sand_aluminum__thumb.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 320,
+        "height": 240,
+        "bytes": 39740,
+        "sha256": "bbc0f3887b6707bd"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "sand_aluminum",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/studio_headphones__sand_aluminum__profile.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 84895,
+        "sha256": "4dec97e8caf3587b"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "sand_aluminum",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/studio_headphones__sand_aluminum__detail.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 109298,
+        "sha256": "53cfd471094dc63f"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "forest_copper",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/studio_headphones__forest_copper__hero.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 84203,
+        "sha256": "036e91f8606df5ea"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "forest_copper",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/studio_headphones__forest_copper__thumb.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 320,
+        "height": 240,
+        "bytes": 35578,
+        "sha256": "26d84e57aa84f9c7"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "forest_copper",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/studio_headphones__forest_copper__detail.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 94329,
+        "sha256": "050cd136dd12ea0c"
+      },
+      {
+        "productId": "studio_headphones",
+        "finishId": "forest_copper",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/studio_headphones__forest_copper__profile.png",
+        "source": "saql/ai_synth.cpp::studio_headphones",
+        "width": 640,
+        "height": 420,
+        "bytes": 76931,
+        "sha256": "ff3bb3c949901814"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Studio Headphones H4 (studio_headphones)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_studio_headphones() {\n  Mesh m;\n  { // Primitive #1 (TUBE, material slot 0)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.580f, 0.720f, 0.000f}, {-0.520f, 1.180f, 0.000f}, {0.000f, 1.380f, 0.000f}, {0.520f, 1.180f, 0.000f}, {0.580f, 0.720f, 0.000f}}, 0.080f, 0.080f, 32, 14, 0);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {-0.580f, 0.740f, 0.000f}, {-0.560f, 0.420f, 0.000f}, 0.036f, 0.032f, 20, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.580f, 0.740f, 0.000f}, {0.560f, 0.420f, 0.000f}, 0.036f, 0.032f, 20, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.160f, 0.320f, 0.280f}, 20, 32, 0);\n    m.appendTransformed(sub, {-0.500f, 0.360f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.160f, 0.320f, 0.280f}, 20, 32, 0);\n    m.appendTransformed(sub, {0.500f, 0.360f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #6 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.220f, 0.090f, 360.0f, 40, 16, 2);\n    m.appendTransformed(sub, {-0.360f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #7 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.220f, 0.090f, 360.0f, 40, 16, 2);\n    m.appendTransformed(sub, {0.360f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #8 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.190f, 0.025f, 360.0f, 36, 12, 1);\n    m.appendTransformed(sub, {-0.630f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #9 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.190f, 0.025f, 360.0f, 36, 12, 1);\n    m.appendTransformed(sub, {0.630f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #10 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, -0.060f, 0.000f}, {0.000f, 0.020f, 0.000f}, 0.560f, 0.520f, 44, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:52:59.210Z",
+    "matType": 3
+  },
+  {
+    "id": "glass_bottle",
+    "nameAr": "\u0639\u0628\u0648\u0629 \u0631\u064e\u062c\u064e\u0651\u0629 \u0627\u0644\u0645\u062b\u0644\u062c\u0629",
+    "nameEn": "Rajja Two-Tone Bottle",
+    "categoryAr": "\u0645\u0634\u0631\u0648\u0628\u0627\u062a \u0637\u0628\u064a\u0639\u064a\u0629",
+    "categoryEn": "Craft Beverages",
+    "priceUsd": 22,
+    "summaryAr": "\u0642\u0627\u0631\u0648\u0631\u0629 \u0632\u062c\u0627\u062c\u064a\u0629 \u0645\u0646\u062d\u0648\u062a\u0629 \u0628\u0637\u0628\u0642\u062a\u064a \u0639\u0635\u064a\u0631 \u0637\u0628\u064a\u0639\u064a \u0648\u063a\u0637\u0627\u0621 \u0645\u0639\u062f\u0646\u064a \u0645\u0635\u0642\u0648\u0644.",
+    "summaryEn": "Sculpted two-tone craft juice carafe with anodized screw collar and embossed seal.",
+    "defaultFinish": "peach_berry",
+    "meshUrl": "/api/saql/media/meshes/glass_bottle.json",
+    "vertexCount": 2133,
+    "triangleCount": 3504,
+    "meshSha256": "e93958db06515511",
+    "finishes": [
+      {
+        "id": "peach_berry",
+        "nameAr": "\u062e\u0648\u062e \u0648\u062a\u0648\u062a",
+        "nameEn": "Peach & Berry",
+        "bodyColor": [
+          0.94,
+          0.62,
+          0.5
+        ],
+        "accentColor": [
+          0.46,
+          0.08,
+          0.22
+        ],
+        "detailColor": [
+          0.95,
+          0.84,
+          0.72
+        ],
+        "metalness": 0.18,
+        "roughness": 0.2,
+        "bgTop": [
+          0.28,
+          0.14,
+          0.12
+        ],
+        "bgBottom": [
+          0.1,
+          0.03,
+          0.04
+        ],
+        "swatchHex": "#F07B67"
+      },
+      {
+        "id": "mango_mint",
+        "nameAr": "\u0645\u0627\u0646\u062c\u0648 \u0648\u0646\u0639\u0646\u0627\u0639",
+        "nameEn": "Mango Mint",
+        "bodyColor": [
+          0.96,
+          0.74,
+          0.26
+        ],
+        "accentColor": [
+          0.12,
+          0.44,
+          0.28
+        ],
+        "detailColor": [
+          0.98,
+          0.9,
+          0.7
+        ],
+        "metalness": 0.15,
+        "roughness": 0.22,
+        "bgTop": [
+          0.26,
+          0.19,
+          0.06
+        ],
+        "bgBottom": [
+          0.08,
+          0.05,
+          0.02
+        ],
+        "swatchHex": "#F5BD42"
+      },
+      {
+        "id": "hibiscus_noir",
+        "nameAr": "\u0643\u0631\u0643\u062f\u064a\u0647 \u0648\u0644\u064a\u0645\u0648\u0646",
+        "nameEn": "Hibiscus Noir",
+        "bodyColor": [
+          0.68,
+          0.1,
+          0.24
+        ],
+        "accentColor": [
+          0.16,
+          0.08,
+          0.12
+        ],
+        "detailColor": [
+          0.94,
+          0.82,
+          0.84
+        ],
+        "metalness": 0.22,
+        "roughness": 0.2,
+        "bgTop": [
+          0.22,
+          0.06,
+          0.1
+        ],
+        "bgBottom": [
+          0.07,
+          0.015,
+          0.03
+        ],
+        "swatchHex": "#AD1A3D"
+      }
+    ],
+    "renderedViews": {
+      "peach_berry": {
+        "thumb": "/api/saql/media/assets/glass_bottle__peach_berry__thumb.png",
+        "profile": "/api/saql/media/assets/glass_bottle__peach_berry__profile.png",
+        "hero": "/api/saql/media/assets/glass_bottle__peach_berry__hero.png",
+        "detail": "/api/saql/media/assets/glass_bottle__peach_berry__detail.png"
+      },
+      "mango_mint": {
+        "hero": "/api/saql/media/assets/glass_bottle__mango_mint__hero.png",
+        "thumb": "/api/saql/media/assets/glass_bottle__mango_mint__thumb.png",
+        "profile": "/api/saql/media/assets/glass_bottle__mango_mint__profile.png",
+        "detail": "/api/saql/media/assets/glass_bottle__mango_mint__detail.png"
+      },
+      "hibiscus_noir": {
+        "hero": "/api/saql/media/assets/glass_bottle__hibiscus_noir__hero.png",
+        "thumb": "/api/saql/media/assets/glass_bottle__hibiscus_noir__thumb.png",
+        "detail": "/api/saql/media/assets/glass_bottle__hibiscus_noir__detail.png",
+        "profile": "/api/saql/media/assets/glass_bottle__hibiscus_noir__profile.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "glass_bottle",
+        "finishId": "peach_berry",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/glass_bottle__peach_berry__thumb.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 320,
+        "height": 240,
+        "bytes": 43141,
+        "sha256": "2eb884c42c34b746"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "peach_berry",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/glass_bottle__peach_berry__profile.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 90051,
+        "sha256": "af2956bb4fc06b4f"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "peach_berry",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/glass_bottle__peach_berry__hero.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 91338,
+        "sha256": "5747a05e1a2d601f"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "peach_berry",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/glass_bottle__peach_berry__detail.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 101401,
+        "sha256": "43de5fb6bfff09d8"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "mango_mint",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/glass_bottle__mango_mint__hero.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 102642,
+        "sha256": "e6e7ede6878fae77"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "mango_mint",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/glass_bottle__mango_mint__thumb.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 320,
+        "height": 240,
+        "bytes": 48677,
+        "sha256": "132671df4c70bdb8"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "mango_mint",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/glass_bottle__mango_mint__profile.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 100530,
+        "sha256": "2ce57d68bf1d0f0c"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "mango_mint",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/glass_bottle__mango_mint__detail.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 113188,
+        "sha256": "f316b2030f63aeb8"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "hibiscus_noir",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/glass_bottle__hibiscus_noir__hero.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 93515,
+        "sha256": "bd109d02f3f9187f"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "hibiscus_noir",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/glass_bottle__hibiscus_noir__thumb.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 320,
+        "height": 240,
+        "bytes": 43350,
+        "sha256": "ffe2d8423623d301"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "hibiscus_noir",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/glass_bottle__hibiscus_noir__detail.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 105622,
+        "sha256": "504a0132d9df7a79"
+      },
+      {
+        "productId": "glass_bottle",
+        "finishId": "hibiscus_noir",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/glass_bottle__hibiscus_noir__profile.png",
+        "source": "saql/ai_synth.cpp::glass_bottle",
+        "width": 640,
+        "height": 420,
+        "bytes": 89879,
+        "sha256": "ff17debd86d0fabd"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Rajja Two-Tone Bottle (glass_bottle)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_glass_bottle() {\n  Mesh m;\n  { // Primitive #1 (LATHE, material slot 1)\n    Mesh sub;\n    addLatheLocal(sub, {{0.330f, 0.000f}, {0.360f, 0.060f}, {0.368f, 0.540f}, {0.340f, 0.550f}}, 48, 1, true);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (LATHE, material slot 0)\n    Mesh sub;\n    addLatheLocal(sub, {{0.352f, 0.000f}, {0.368f, 0.400f}, {0.330f, 0.600f}, {0.160f, 0.780f}, {0.150f, 0.940f}, {0.168f, 0.960f}}, 48, 0, true);\n    m.appendTransformed(sub, {0.000f, 0.540f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.180f, 0.000f}, 0.185f, 0.180f, 36, 1);\n    m.appendTransformed(sub, {0.000f, 1.460f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.176f, 0.020f, 360.0f, 32, 12, 2);\n    m.appendTransformed(sub, {0.000f, 1.440f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (BBOX, material slot 3)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.170f, 0.220f, 0.020f}, 0.015f, 3);\n    m.appendTransformed(sub, {0.000f, 0.640f, 0.362f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:50:18.839Z",
+    "matType": 4
+  },
+  {
+    "id": "earbuds_case",
+    "nameAr": "\u0633\u0645\u0627\u0639\u0627\u062a \u0645\u0648\u062c \u0648\u0646 \u0627\u0644\u0644\u0627\u0633\u0644\u0643\u064a\u0629",
+    "nameEn": "Mawj One Wireless Earbuds",
+    "categoryAr": "\u0635\u0648\u062a\u064a\u0627\u062a \u0644\u0627\u0633\u0644\u0643\u064a\u0629",
+    "categoryEn": "Wireless Audio",
+    "priceUsd": 165,
+    "summaryAr": "\u0639\u0644\u0628\u0629 \u0634\u062d\u0646 \u0645\u0635\u0642\u0648\u0644\u0629 \u0628\u063a\u0637\u0627\u0621 \u0645\u0641\u0635\u0644\u064a \u0648\u0633\u0645\u0627\u0639\u062a\u064a\u0646 \u0628\u062a\u0635\u0645\u064a\u0645 \u0623\u0631\u063a\u0648\u0646\u0648\u0645\u064a \u0645\u0639 \u062a\u062d\u0643\u0645 \u0635\u0648\u062a\u064a \u062f\u0642\u064a\u0642.",
+    "summaryEn": "Sculpted pebble charging dock with twin ergonomic wireless stems and acoustic ear tips.",
+    "defaultFinish": "lavender_lilac",
+    "meshUrl": "/api/saql/media/meshes/earbuds_case.json",
+    "vertexCount": 3991,
+    "triangleCount": 7100,
+    "meshSha256": "381beda98ec834bc",
+    "finishes": [
+      {
+        "id": "lavender_lilac",
+        "nameAr": "\u0644\u0627\u0641\u0646\u062f\u0631 \u0646\u0627\u0639\u0645",
+        "nameEn": "Studio Lavender",
+        "bodyColor": [
+          0.64,
+          0.56,
+          0.88
+        ],
+        "accentColor": [
+          0.22,
+          0.17,
+          0.4
+        ],
+        "detailColor": [
+          0.86,
+          0.83,
+          0.96
+        ],
+        "metalness": 0.62,
+        "roughness": 0.24,
+        "bgTop": [
+          0.18,
+          0.15,
+          0.28
+        ],
+        "bgBottom": [
+          0.05,
+          0.04,
+          0.1
+        ],
+        "swatchHex": "#A38FE0"
+      },
+      {
+        "id": "pearl_ivory",
+        "nameAr": "\u0644\u0624\u0644\u0624\u064a \u0623\u0628\u064a\u0636",
+        "nameEn": "Pearl Chalk",
+        "bodyColor": [
+          0.88,
+          0.87,
+          0.91
+        ],
+        "accentColor": [
+          0.34,
+          0.28,
+          0.56
+        ],
+        "detailColor": [
+          0.18,
+          0.16,
+          0.24
+        ],
+        "metalness": 0.48,
+        "roughness": 0.26,
+        "bgTop": [
+          0.18,
+          0.17,
+          0.22
+        ],
+        "bgBottom": [
+          0.05,
+          0.045,
+          0.08
+        ],
+        "swatchHex": "#E0DEE8"
+      },
+      {
+        "id": "midnight_plum",
+        "nameAr": "\u0644\u064a\u0644\u0643\u064a \u062f\u0627\u0643\u0646",
+        "nameEn": "Midnight Plum",
+        "bodyColor": [
+          0.14,
+          0.11,
+          0.24
+        ],
+        "accentColor": [
+          0.76,
+          0.68,
+          0.95
+        ],
+        "detailColor": [
+          0.38,
+          0.32,
+          0.62
+        ],
+        "metalness": 0.72,
+        "roughness": 0.22,
+        "bgTop": [
+          0.11,
+          0.09,
+          0.19
+        ],
+        "bgBottom": [
+          0.02,
+          0.015,
+          0.05
+        ],
+        "swatchHex": "#241C3D"
+      }
+    ],
+    "renderedViews": {
+      "lavender_lilac": {
+        "thumb": "/api/saql/media/assets/earbuds_case__lavender_lilac__thumb.png",
+        "profile": "/api/saql/media/assets/earbuds_case__lavender_lilac__profile.png",
+        "hero": "/api/saql/media/assets/earbuds_case__lavender_lilac__hero.png",
+        "detail": "/api/saql/media/assets/earbuds_case__lavender_lilac__detail.png"
+      },
+      "pearl_ivory": {
+        "hero": "/api/saql/media/assets/earbuds_case__pearl_ivory__hero.png",
+        "thumb": "/api/saql/media/assets/earbuds_case__pearl_ivory__thumb.png",
+        "profile": "/api/saql/media/assets/earbuds_case__pearl_ivory__profile.png",
+        "detail": "/api/saql/media/assets/earbuds_case__pearl_ivory__detail.png"
+      },
+      "midnight_plum": {
+        "thumb": "/api/saql/media/assets/earbuds_case__midnight_plum__thumb.png",
+        "hero": "/api/saql/media/assets/earbuds_case__midnight_plum__hero.png",
+        "profile": "/api/saql/media/assets/earbuds_case__midnight_plum__profile.png",
+        "detail": "/api/saql/media/assets/earbuds_case__midnight_plum__detail.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "earbuds_case",
+        "finishId": "lavender_lilac",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/earbuds_case__lavender_lilac__thumb.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 320,
+        "height": 240,
+        "bytes": 52049,
+        "sha256": "e656cf073814547f"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "lavender_lilac",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/earbuds_case__lavender_lilac__profile.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 101705,
+        "sha256": "23f7784579ff98b5"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "lavender_lilac",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/earbuds_case__lavender_lilac__hero.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 126506,
+        "sha256": "5a2d5849eabb54b0"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "lavender_lilac",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/earbuds_case__lavender_lilac__detail.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 142656,
+        "sha256": "47fc365ae337afaf"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "pearl_ivory",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/earbuds_case__pearl_ivory__hero.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 106727,
+        "sha256": "987bd05fc11eb5d6"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "pearl_ivory",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/earbuds_case__pearl_ivory__thumb.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 320,
+        "height": 240,
+        "bytes": 44259,
+        "sha256": "c5e22d82aaab5d68"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "pearl_ivory",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/earbuds_case__pearl_ivory__profile.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 83803,
+        "sha256": "08ef09340b5b1c63"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "pearl_ivory",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/earbuds_case__pearl_ivory__detail.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 121485,
+        "sha256": "5c4c72468b6a853e"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "midnight_plum",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/earbuds_case__midnight_plum__thumb.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 320,
+        "height": 240,
+        "bytes": 44190,
+        "sha256": "7c98ed7afcb2c8ec"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "midnight_plum",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/earbuds_case__midnight_plum__hero.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 103456,
+        "sha256": "5fa4865b694e3ce6"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "midnight_plum",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/earbuds_case__midnight_plum__profile.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 89012,
+        "sha256": "662705426c3b026f"
+      },
+      {
+        "productId": "earbuds_case",
+        "finishId": "midnight_plum",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/earbuds_case__midnight_plum__detail.png",
+        "source": "saql/ai_synth.cpp::earbuds_case",
+        "width": 640,
+        "height": 420,
+        "bytes": 114831,
+        "sha256": "5134a6c628c31da9"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Mawj One Wireless Earbuds (earbuds_case)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_earbuds_case() {\n  Mesh m;\n  { // Primitive #1 (BBOX, material slot 0)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.460f, 0.250f, 0.260f}, 0.120f, 0);\n    m.appendTransformed(sub, {0.000f, 0.260f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (BBOX, material slot 1)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.380f, 0.040f, 0.180f}, 0.030f, 1);\n    m.appendTransformed(sub, {0.000f, 0.480f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (BBOX, material slot 2)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.440f, 0.220f, 0.120f}, 0.100f, 2);\n    m.appendTransformed(sub, {0.000f, 0.720f, -0.260f}, {-62.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.130f, 0.140f, 0.120f}, 16, 26, 3);\n    m.appendTransformed(sub, {-0.240f, 0.740f, 0.120f}, {0.0f, 0.0f, 12.0f});\n  }\n  { // Primitive #5 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.260f, 0.000f}, 0.036f, 0.044f, 20, 1);\n    m.appendTransformed(sub, {-0.280f, 0.460f, 0.120f}, {0.0f, 0.0f, -6.0f});\n  }\n  { // Primitive #6 (SPHERE, material slot 2)\n    Mesh sub;\n    addSphereLocal(sub, {0.065f, 0.075f, 0.065f}, 12, 20, 2);\n    m.appendTransformed(sub, {-0.140f, 0.760f, 0.160f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #7 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.130f, 0.140f, 0.120f}, 16, 26, 3);\n    m.appendTransformed(sub, {0.240f, 0.740f, 0.120f}, {0.0f, 0.0f, -12.0f});\n  }\n  { // Primitive #8 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.260f, 0.000f}, 0.036f, 0.044f, 20, 1);\n    m.appendTransformed(sub, {0.280f, 0.460f, 0.120f}, {0.0f, 0.0f, 6.0f});\n  }\n  { // Primitive #9 (SPHERE, material slot 2)\n    Mesh sub;\n    addSphereLocal(sub, {0.065f, 0.075f, 0.065f}, 12, 20, 2);\n    m.appendTransformed(sub, {0.140f, 0.760f, 0.160f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:50:17.556Z",
+    "matType": 3
+  },
+  {
+    "id": "runner_shoe",
+    "nameAr": "\u062d\u0630\u0627\u0621 \u0648\u064e\u062b\u0652\u0628 \u0627\u0644\u0643\u0631\u0628\u0648\u0646\u064a",
+    "nameEn": "Wathb Carbon Runner",
+    "categoryAr": "\u0623\u062d\u0630\u064a\u0629 \u0631\u064a\u0627\u0636\u064a\u0629",
+    "categoryEn": "Athletic Footwear",
+    "priceUsd": 210,
+    "summaryAr": "\u0646\u0639\u0644 \u0643\u0631\u0628\u0648\u0646\u064a \u0645\u062a\u0639\u062f\u062f \u0627\u0644\u0637\u0628\u0642\u0627\u062a \u0645\u0639 \u0648\u0633\u0627\u062f\u0629 \u0625\u0633\u0641\u0646\u062c\u064a\u0629 \u062b\u0646\u0627\u0626\u064a\u0629 \u0627\u0644\u0643\u062b\u0627\u0641\u0629 \u0648\u062c\u0632\u0621 \u0639\u0644\u0648\u064a \u0645\u0633\u0627\u0645\u064a \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0641\u0643\u064a\u0643.",
+    "summaryEn": "Layered carbon-plate runner featuring dual-density cushion midsole and breathable contoured upper.",
+    "defaultFinish": "ember_crimson",
+    "meshUrl": "/api/saql/media/meshes/runner_shoe.json",
+    "vertexCount": 10650,
+    "triangleCount": 19992,
+    "meshSha256": "ab38e103d1e782b5",
+    "finishes": [
+      {
+        "id": "ember_crimson",
+        "nameAr": "\u0644\u0647\u0628 \u062c\u0631\u064a\u0621",
+        "nameEn": "Ember Crimson",
+        "bodyColor": [
+          0.92,
+          0.3,
+          0.12
+        ],
+        "accentColor": [
+          0.1,
+          0.1,
+          0.12
+        ],
+        "detailColor": [
+          0.94,
+          0.9,
+          0.84
+        ],
+        "metalness": 0.22,
+        "roughness": 0.32,
+        "bgTop": [
+          0.28,
+          0.09,
+          0.05
+        ],
+        "bgBottom": [
+          0.08,
+          0.02,
+          0.01
+        ],
+        "swatchHex": "#EB4D1F"
+      },
+      {
+        "id": "carbon_cobalt",
+        "nameAr": "\u0643\u0631\u0628\u0648\u0646 \u0648\u0643\u0648\u0628\u0627\u0644\u062a",
+        "nameEn": "Carbon Cobalt",
+        "bodyColor": [
+          0.12,
+          0.13,
+          0.16
+        ],
+        "accentColor": [
+          0.18,
+          0.44,
+          0.88
+        ],
+        "detailColor": [
+          0.92,
+          0.93,
+          0.96
+        ],
+        "metalness": 0.42,
+        "roughness": 0.28,
+        "bgTop": [
+          0.1,
+          0.12,
+          0.18
+        ],
+        "bgBottom": [
+          0.02,
+          0.025,
+          0.05
+        ],
+        "swatchHex": "#1F2129"
+      },
+      {
+        "id": "chalk_obsidian",
+        "nameAr": "\u0637\u0628\u0627\u0634\u064a\u0631\u064a \u0648\u0623\u0633\u0648\u062f",
+        "nameEn": "Chalk Obsidian",
+        "bodyColor": [
+          0.89,
+          0.87,
+          0.83
+        ],
+        "accentColor": [
+          0.92,
+          0.32,
+          0.14
+        ],
+        "detailColor": [
+          0.12,
+          0.12,
+          0.14
+        ],
+        "metalness": 0.16,
+        "roughness": 0.36,
+        "bgTop": [
+          0.18,
+          0.15,
+          0.13
+        ],
+        "bgBottom": [
+          0.04,
+          0.03,
+          0.025
+        ],
+        "swatchHex": "#E3DED4"
+      }
+    ],
+    "renderedViews": {
+      "ember_crimson": {
+        "thumb": "/api/saql/media/assets/runner_shoe__ember_crimson__thumb.png",
+        "hero": "/api/saql/media/assets/runner_shoe__ember_crimson__hero.png",
+        "profile": "/api/saql/media/assets/runner_shoe__ember_crimson__profile.png",
+        "detail": "/api/saql/media/assets/runner_shoe__ember_crimson__detail.png"
+      },
+      "carbon_cobalt": {
+        "hero": "/api/saql/media/assets/runner_shoe__carbon_cobalt__hero.png",
+        "thumb": "/api/saql/media/assets/runner_shoe__carbon_cobalt__thumb.png",
+        "profile": "/api/saql/media/assets/runner_shoe__carbon_cobalt__profile.png",
+        "detail": "/api/saql/media/assets/runner_shoe__carbon_cobalt__detail.png"
+      },
+      "chalk_obsidian": {
+        "thumb": "/api/saql/media/assets/runner_shoe__chalk_obsidian__thumb.png",
+        "hero": "/api/saql/media/assets/runner_shoe__chalk_obsidian__hero.png",
+        "profile": "/api/saql/media/assets/runner_shoe__chalk_obsidian__profile.png",
+        "detail": "/api/saql/media/assets/runner_shoe__chalk_obsidian__detail.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "runner_shoe",
+        "finishId": "ember_crimson",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/runner_shoe__ember_crimson__thumb.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 320,
+        "height": 240,
+        "bytes": 43825,
+        "sha256": "1f1c36fa6443ae12"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "ember_crimson",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/runner_shoe__ember_crimson__hero.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 95912,
+        "sha256": "c184009e0bfe8398"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "ember_crimson",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/runner_shoe__ember_crimson__profile.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 77688,
+        "sha256": "d6c589b64c5dcc16"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "ember_crimson",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/runner_shoe__ember_crimson__detail.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 112361,
+        "sha256": "fc78f6ce63cf154c"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "carbon_cobalt",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/runner_shoe__carbon_cobalt__hero.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 75100,
+        "sha256": "9b3e2734acc7273c"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "carbon_cobalt",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/runner_shoe__carbon_cobalt__thumb.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 320,
+        "height": 240,
+        "bytes": 32524,
+        "sha256": "309926bd03d6cc3a"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "carbon_cobalt",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/runner_shoe__carbon_cobalt__profile.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 57299,
+        "sha256": "0125c264b849a65d"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "carbon_cobalt",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/runner_shoe__carbon_cobalt__detail.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 90737,
+        "sha256": "2c1e5b0836841c7d"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "chalk_obsidian",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/runner_shoe__chalk_obsidian__thumb.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 320,
+        "height": 240,
+        "bytes": 35154,
+        "sha256": "ab1a686f5da2f456"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "chalk_obsidian",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/runner_shoe__chalk_obsidian__hero.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 81151,
+        "sha256": "22876da072c50636"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "chalk_obsidian",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/runner_shoe__chalk_obsidian__profile.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 64616,
+        "sha256": "fde45a6524d64697"
+      },
+      {
+        "productId": "runner_shoe",
+        "finishId": "chalk_obsidian",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/runner_shoe__chalk_obsidian__detail.png",
+        "source": "saql/ai_synth.cpp::runner_shoe",
+        "width": 640,
+        "height": 420,
+        "bytes": 90765,
+        "sha256": "095955c86988101c"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Wathb Carbon Runner (runner_shoe)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_runner_shoe() {\n  Mesh m;\n  { // Primitive #1 (BBOX, material slot 1)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.640f, 0.036f, 0.230f}, 0.030f, 1);\n    m.appendTransformed(sub, {-0.040f, 0.055f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (BBOX, material slot 1)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.220f, 0.034f, 0.210f}, 0.025f, 1);\n    m.appendTransformed(sub, {0.480f, 0.090f, 0.000f}, {0.0f, 0.0f, 14.0f});\n  }\n  { // Primitive #3 (BBOX, material slot 0)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.660f, 0.088f, 0.225f}, 0.065f, 0);\n    m.appendTransformed(sub, {-0.020f, 0.175f, 0.000f}, {0.0f, 0.0f, -4.0f});\n  }\n  { // Primitive #4 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.260f, 0.110f, 0.220f}, 14, 24, 0);\n    m.appendTransformed(sub, {-0.460f, 0.190f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 2)\n    Mesh sub;\n    addSphereLocal(sub, {0.540f, 0.175f, 0.205f}, 18, 32, 2);\n    m.appendTransformed(sub, {0.160f, 0.310f, 0.000f}, {0.0f, 0.0f, -10.0f});\n  }\n  { // Primitive #6 (SPHERE, material slot 2)\n    Mesh sub;\n    addSphereLocal(sub, {0.260f, 0.220f, 0.190f}, 16, 28, 2);\n    m.appendTransformed(sub, {-0.360f, 0.380f, 0.000f}, {0.0f, 0.0f, 16.0f});\n  }\n  { // Primitive #7 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.145f, 0.048f, 360.0f, 28, 12, 2);\n    m.appendTransformed(sub, {-0.320f, 0.530f, 0.000f}, {0.0f, 0.0f, 16.0f});\n  }\n  { // Primitive #8 (TUBE, material slot 3)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.080f, 0.490f, 0.130f}, {0.080f, 0.480f, 0.000f}, {-0.080f, 0.490f, -0.130f}}, 0.028f, 0.024f, 20, 10, 3);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #9 (TUBE, material slot 3)\n    Mesh sub;\n    addTubeLocal(sub, {{0.060f, 0.440f, 0.130f}, {0.220f, 0.430f, 0.000f}, {0.060f, 0.440f, -0.130f}}, 0.026f, 0.022f, 20, 10, 3);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #10 (TUBE, material slot 3)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.240f, 0.360f, 0.200f}, {0.020f, 0.320f, 0.210f}, {0.280f, 0.280f, 0.180f}}, 0.028f, 0.022f, 22, 10, 3);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #11 (TUBE, material slot 3)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.240f, 0.360f, -0.200f}, {0.020f, 0.320f, -0.210f}, {0.280f, 0.280f, -0.180f}}, 0.028f, 0.022f, 22, 10, 3);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:50:16.075Z",
+    "matType": 2
+  },
+  {
+    "id": "artisan_truffle",
+    "nameAr": "\u0644\u064f\u0642\u064a\u0645\u0629 \u0645\u062d\u0634\u0648\u0629 \u0641\u0627\u062e\u0631\u0629",
+    "nameEn": "Artisan Filled Luqayma",
+    "categoryAr": "\u062d\u0644\u0648\u064a\u0627\u062a \u0645\u062e\u062a\u0635\u0629",
+    "categoryEn": "Artisanal Pastry",
+    "priceUsd": 16,
+    "summaryAr": "\u0644\u0642\u064a\u0645\u0629 \u0630\u0647\u0628\u064a\u0629 \u0645\u0642\u0631\u0645\u0634\u0629 \u0628\u0642\u0644\u0628 \u0643\u0631\u064a\u0645\u0629 \u063a\u0646\u064a\u0629 \u0648\u062e\u0637\u0648\u0637 \u0635\u0648\u0635 \u0644\u0627\u0645\u0639\u0629 \u062a\u0646\u0643\u0634\u0641 \u0639\u0646\u062f \u0627\u0644\u0646\u0642\u0631 \u0644\u0644\u062a\u0641\u0643\u064a\u0643.",
+    "summaryEn": "Crisp golden pastry shell filled with velvety cream core and ribbons of berry or pistachio glaze.",
+    "defaultFinish": "strawberry_rose",
+    "meshUrl": "/api/saql/media/meshes/artisan_truffle.json",
+    "vertexCount": 3959,
+    "triangleCount": 7104,
+    "meshSha256": "f88573807074d745",
+    "finishes": [
+      {
+        "id": "strawberry_rose",
+        "nameAr": "\u0641\u0631\u0627\u0648\u0644\u0629 \u0648\u0631\u062f\u064a\u0629",
+        "nameEn": "Strawberry Rose",
+        "bodyColor": [
+          0.84,
+          0.46,
+          0.22
+        ],
+        "accentColor": [
+          0.92,
+          0.24,
+          0.48
+        ],
+        "detailColor": [
+          0.96,
+          0.88,
+          0.78
+        ],
+        "metalness": 0.08,
+        "roughness": 0.36,
+        "bgTop": [
+          0.28,
+          0.14,
+          0.2
+        ],
+        "bgBottom": [
+          0.1,
+          0.04,
+          0.07
+        ],
+        "swatchHex": "#F46A92"
+      },
+      {
+        "id": "pistachio_lime",
+        "nameAr": "\u0641\u0633\u062a\u0642 \u0623\u062e\u0636\u0631",
+        "nameEn": "Pistachio Lime",
+        "bodyColor": [
+          0.82,
+          0.48,
+          0.22
+        ],
+        "accentColor": [
+          0.52,
+          0.76,
+          0.22
+        ],
+        "detailColor": [
+          0.94,
+          0.92,
+          0.82
+        ],
+        "metalness": 0.08,
+        "roughness": 0.34,
+        "bgTop": [
+          0.18,
+          0.25,
+          0.1
+        ],
+        "bgBottom": [
+          0.06,
+          0.1,
+          0.03
+        ],
+        "swatchHex": "#95C93D"
+      },
+      {
+        "id": "lavender_berry",
+        "nameAr": "\u062a\u0648\u062a \u0644\u0627\u0641\u0646\u062f\u0631",
+        "nameEn": "Lavender Berry",
+        "bodyColor": [
+          0.76,
+          0.44,
+          0.26
+        ],
+        "accentColor": [
+          0.48,
+          0.38,
+          0.78
+        ],
+        "detailColor": [
+          0.92,
+          0.88,
+          0.96
+        ],
+        "metalness": 0.1,
+        "roughness": 0.34,
+        "bgTop": [
+          0.18,
+          0.15,
+          0.28
+        ],
+        "bgBottom": [
+          0.06,
+          0.04,
+          0.12
+        ],
+        "swatchHex": "#7E6BC4"
+      }
+    ],
+    "renderedViews": {
+      "strawberry_rose": {
+        "thumb": "/api/saql/media/assets/artisan_truffle__strawberry_rose__thumb.png",
+        "hero": "/api/saql/media/assets/artisan_truffle__strawberry_rose__hero.png",
+        "profile": "/api/saql/media/assets/artisan_truffle__strawberry_rose__profile.png",
+        "detail": "/api/saql/media/assets/artisan_truffle__strawberry_rose__detail.png"
+      },
+      "pistachio_lime": {
+        "hero": "/api/saql/media/assets/artisan_truffle__pistachio_lime__hero.png",
+        "thumb": "/api/saql/media/assets/artisan_truffle__pistachio_lime__thumb.png",
+        "profile": "/api/saql/media/assets/artisan_truffle__pistachio_lime__profile.png",
+        "detail": "/api/saql/media/assets/artisan_truffle__pistachio_lime__detail.png"
+      },
+      "lavender_berry": {
+        "thumb": "/api/saql/media/assets/artisan_truffle__lavender_berry__thumb.png",
+        "hero": "/api/saql/media/assets/artisan_truffle__lavender_berry__hero.png",
+        "detail": "/api/saql/media/assets/artisan_truffle__lavender_berry__detail.png",
+        "profile": "/api/saql/media/assets/artisan_truffle__lavender_berry__profile.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "artisan_truffle",
+        "finishId": "strawberry_rose",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/artisan_truffle__strawberry_rose__thumb.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 320,
+        "height": 240,
+        "bytes": 49856,
+        "sha256": "89ddffccd08bb10e"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "strawberry_rose",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/artisan_truffle__strawberry_rose__hero.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 122214,
+        "sha256": "ccc0e7047b1041dc"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "strawberry_rose",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/artisan_truffle__strawberry_rose__profile.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 117900,
+        "sha256": "de639a1e96e7ea9c"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "strawberry_rose",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/artisan_truffle__strawberry_rose__detail.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 148227,
+        "sha256": "63a1458527e1d3a5"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "pistachio_lime",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/artisan_truffle__pistachio_lime__hero.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 127311,
+        "sha256": "51eb7e5a5803d94b"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "pistachio_lime",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/artisan_truffle__pistachio_lime__thumb.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 320,
+        "height": 240,
+        "bytes": 52520,
+        "sha256": "6d8bb8c06e0bab2a"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "pistachio_lime",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/artisan_truffle__pistachio_lime__profile.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 122313,
+        "sha256": "a56095596ddcabed"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "pistachio_lime",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/artisan_truffle__pistachio_lime__detail.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 153321,
+        "sha256": "d4929e5237ac7956"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "lavender_berry",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/artisan_truffle__lavender_berry__thumb.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 320,
+        "height": 240,
+        "bytes": 47894,
+        "sha256": "b25b4acb8e8c1058"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "lavender_berry",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/artisan_truffle__lavender_berry__hero.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 118666,
+        "sha256": "3d4e763a649800a9"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "lavender_berry",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/artisan_truffle__lavender_berry__detail.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 144582,
+        "sha256": "fb761aa30ccd7cd2"
+      },
+      {
+        "productId": "artisan_truffle",
+        "finishId": "lavender_berry",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/artisan_truffle__lavender_berry__profile.png",
+        "source": "saql/ai_synth.cpp::artisan_truffle",
+        "width": 640,
+        "height": 420,
+        "bytes": 114131,
+        "sha256": "49fb9416b702742b"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Artisan Filled Luqayma (artisan_truffle)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_artisan_truffle() {\n  Mesh m;\n  { // Primitive #1 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.560f, 0.500f, 0.560f}, 24, 40, 0);\n    m.appendTransformed(sub, {0.000f, 0.500f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (SPHERE, material slot 2)\n    Mesh sub;\n    addSphereLocal(sub, {0.380f, 0.340f, 0.380f}, 18, 28, 2);\n    m.appendTransformed(sub, {0.000f, 0.500f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (TUBE, material slot 1)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.480f, 0.680f, 0.260f}, {-0.260f, 0.940f, 0.180f}, {0.040f, 1.010f, 0.080f}, {0.300f, 0.920f, -0.100f}, {0.490f, 0.660f, -0.240f}}, 0.034f, 0.030f, 28, 14, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 12.0f, 0.0f});\n  }\n  { // Primitive #4 (TUBE, material slot 1)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.360f, 0.720f, -0.340f}, {-0.140f, 0.960f, -0.140f}, {0.160f, 0.970f, 0.120f}, {0.440f, 0.700f, 0.320f}}, 0.032f, 0.028f, 28, 14, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 12.0f, 0.0f});\n  }\n  { // Primitive #5 (TUBE, material slot 1)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.200f, 0.760f, 0.440f}, {0.000f, 0.980f, 0.220f}, {0.220f, 0.960f, -0.120f}, {0.360f, 0.740f, -0.380f}}, 0.030f, 0.026f, 26, 12, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 12.0f, 0.0f});\n  }\n  { // Primitive #6 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.032f, 0.020f, 0.020f}, 10, 14, 3);\n    m.appendTransformed(sub, {-0.260f, 0.860f, 0.280f}, {20.0f, 15.0f, 0.0f});\n  }\n  { // Primitive #7 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.032f, 0.020f, 0.020f}, 10, 14, 3);\n    m.appendTransformed(sub, {0.240f, 0.880f, 0.240f}, {-15.0f, 25.0f, 0.0f});\n  }\n  { // Primitive #8 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.032f, 0.020f, 0.020f}, 10, 14, 3);\n    m.appendTransformed(sub, {0.020f, 0.760f, 0.490f}, {30.0f, 0.0f, 10.0f});\n  }\n  { // Primitive #9 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.032f, 0.020f, 0.020f}, 10, 14, 3);\n    m.appendTransformed(sub, {-0.360f, 0.740f, -0.260f}, {12.0f, 40.0f, 0.0f});\n  }\n  { // Primitive #10 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.032f, 0.020f, 0.020f}, 10, 14, 3);\n    m.appendTransformed(sub, {0.380f, 0.760f, 0.140f}, {-20.0f, 10.0f, 0.0f});\n  }\n  { // Primitive #11 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.032f, 0.020f, 0.020f}, 10, 14, 3);\n    m.appendTransformed(sub, {-0.140f, 0.880f, -0.320f}, {15.0f, -30.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:50:14.621Z",
+    "matType": 1
+  },
+  {
+    "id": "classic_rangefinder_camera_43ab",
+    "nameAr": "\u0643\u0627\u0645\u064a\u0631\u0627 \u0631\u064a\u0646\u062c\u062f\u064a\u0631 \u0643\u0644\u0627\u0633\u064a\u0643\u064a\u0629",
+    "nameEn": "Classic Rangefinder Camera",
+    "categoryAr": "\u0643\u0627\u0645\u064a\u0631\u0627\u062a",
+    "categoryEn": "Cameras",
+    "priceUsd": 890,
+    "summaryAr": "\u062a\u0642\u0646\u064a\u0629 \u0628\u0635\u0631\u064a\u0629 \u062f\u0642\u064a\u0642\u0629 \u0648\u062a\u0635\u0645\u064a\u0645 \u0643\u0644\u0627\u0633\u064a\u0643\u064a \u0623\u0646\u064a\u0642",
+    "summaryEn": "Precision optical technology with classic elegant design",
+    "defaultFinish": "obsidian_brass",
+    "meshUrl": "/api/saql/media/meshes/classic_rangefinder_camera_43ab.json",
+    "vertexCount": 3037,
+    "triangleCount": 4604,
+    "meshSha256": "787aff46a7001146",
+    "finishes": [
+      {
+        "id": "obsidian_brass",
+        "nameAr": "\u0633\u0628\u062c \u0648\u0646\u062d\u0627\u0633 24K",
+        "nameEn": "Obsidian & 24K Brass",
+        "bodyColor": [
+          0.08,
+          0.09,
+          0.11
+        ],
+        "accentColor": [
+          0.86,
+          0.66,
+          0.28
+        ],
+        "detailColor": [
+          0.16,
+          0.28,
+          0.46
+        ],
+        "metalness": 0.72,
+        "roughness": 0.22,
+        "bgTop": [
+          0.12,
+          0.13,
+          0.17
+        ],
+        "bgBottom": [
+          0.02,
+          0.022,
+          0.03
+        ],
+        "swatchHex": "#14171C"
+      },
+      {
+        "id": "ivory_bronze",
+        "nameAr": "\u0639\u0627\u062c\u064a \u0648\u0628\u0631\u0648\u0646\u0632",
+        "nameEn": "Ivory & Bronze",
+        "bodyColor": [
+          0.86,
+          0.82,
+          0.75
+        ],
+        "accentColor": [
+          0.7,
+          0.48,
+          0.26
+        ],
+        "detailColor": [
+          0.24,
+          0.24,
+          0.28
+        ],
+        "metalness": 0.18,
+        "roughness": 0.32,
+        "bgTop": [
+          0.16,
+          0.14,
+          0.12
+        ],
+        "bgBottom": [
+          0.035,
+          0.03,
+          0.024
+        ],
+        "swatchHex": "#DBD1BF"
+      },
+      {
+        "id": "slate_titanium",
+        "nameAr": "\u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645 \u0645\u0635\u0642\u0648\u0644",
+        "nameEn": "Brushed Titanium",
+        "bodyColor": [
+          0.22,
+          0.24,
+          0.28
+        ],
+        "accentColor": [
+          0.82,
+          0.85,
+          0.9
+        ],
+        "detailColor": [
+          0.14,
+          0.24,
+          0.4
+        ],
+        "metalness": 0.84,
+        "roughness": 0.2,
+        "bgTop": [
+          0.1,
+          0.13,
+          0.18
+        ],
+        "bgBottom": [
+          0.02,
+          0.025,
+          0.038
+        ],
+        "swatchHex": "#383D47"
+      }
+    ],
+    "renderedViews": {
+      "obsidian_brass": {
+        "thumb": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__thumb.png",
+        "profile": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__profile.png",
+        "hero": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__hero.png",
+        "detail": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__detail.png"
+      },
+      "ivory_bronze": {
+        "hero": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__hero.png",
+        "thumb": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__thumb.png",
+        "profile": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__profile.png",
+        "detail": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__detail.png"
+      },
+      "slate_titanium": {
+        "thumb": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__thumb.png",
+        "hero": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__hero.png",
+        "profile": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__profile.png",
+        "detail": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__detail.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "obsidian_brass",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__thumb.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 320,
+        "height": 240,
+        "bytes": 33736,
+        "sha256": "e4b10d15c4ef93b3"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "obsidian_brass",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__profile.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 65619,
+        "sha256": "9994c3d34de50045"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "obsidian_brass",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__hero.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 74430,
+        "sha256": "822bdd8a121b5fb4"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "obsidian_brass",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__obsidian_brass__detail.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 80659,
+        "sha256": "2d68d0efc1cf7834"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "ivory_bronze",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__hero.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 81700,
+        "sha256": "ec39b67049187be7"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "ivory_bronze",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__thumb.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 320,
+        "height": 240,
+        "bytes": 37297,
+        "sha256": "b09cc96d9a86568c"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "ivory_bronze",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__profile.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 72370,
+        "sha256": "50ce08812d8cb37c"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "ivory_bronze",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__ivory_bronze__detail.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 91087,
+        "sha256": "c5dba5f16c2ce126"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "slate_titanium",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__thumb.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 320,
+        "height": 240,
+        "bytes": 37211,
+        "sha256": "7fd545e29f6d851d"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "slate_titanium",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__hero.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 82277,
+        "sha256": "d3e601b2d1362a20"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "slate_titanium",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__profile.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 72033,
+        "sha256": "18c25ea82d3901cb"
+      },
+      {
+        "productId": "classic_rangefinder_camera_43ab",
+        "finishId": "slate_titanium",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/classic_rangefinder_camera_43ab__slate_titanium__detail.png",
+        "source": "saql/ai_synth.cpp::classic_rangefinder_camera_43ab",
+        "width": 640,
+        "height": 420,
+        "bytes": 90914,
+        "sha256": "0b39aa859a5930e3"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Classic Rangefinder Camera (classic_rangefinder_camera_43ab)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_classic_rangefinder_camera_43ab() {\n  Mesh m;\n  { // Primitive #1 (BBOX, material slot 0)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.680f, 0.400f, 0.240f}, 0.080f, 0);\n    m.appendTransformed(sub, {0.000f, 0.420f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (BOX, material slot 1)\n    Mesh sub;\n    addCrispBoxLocal(sub, {0.640f, 0.070f, 0.220f}, 1);\n    m.appendTransformed(sub, {0.000f, 0.800f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.000f, 0.240f}, 0.290f, 0.260f, 44, 1);\n    m.appendTransformed(sub, {0.000f, 0.400f, 0.240f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.255f, 0.026f, 360.0f, 44, 14, 1);\n    m.appendTransformed(sub, {0.000f, 0.400f, 0.450f}, {90.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 2)\n    Mesh sub;\n    addSphereLocal(sub, {0.220f, 0.220f, 0.055f}, 18, 32, 2);\n    m.appendTransformed(sub, {0.000f, 0.400f, 0.470f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #6 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.090f, 0.000f}, 0.110f, 0.105f, 28, 1);\n    m.appendTransformed(sub, {-0.420f, 0.870f, 0.020f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #7 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.050f, 0.000f}, 0.080f, 0.075f, 28, 1);\n    m.appendTransformed(sub, {0.360f, 0.870f, 0.020f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #8 (CYL, material slot 3)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.020f, 0.000f}, 0.040f, 0.040f, 20, 3);\n    m.appendTransformed(sub, {0.360f, 0.920f, 0.020f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #9 (BBOX, material slot 1)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.260f, 0.100f, 0.200f}, 0.040f, 1);\n    m.appendTransformed(sub, {0.000f, 0.920f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #10 (BBOX, material slot 2)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.100f, 0.060f, 0.020f}, 0.015f, 2);\n    m.appendTransformed(sub, {-0.360f, 0.680f, 0.240f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "ai_cpp17",
+    "createdAt": "2026-12-28T15:34:50.394Z",
+    "matType": 0
+  },
+  {
+    "id": "luxury_studio_headphones_49c5",
+    "nameAr": "\u0633\u0645\u0627\u0639\u0627\u062a \u0627\u0633\u062a\u0648\u062f\u064a\u0648 \u0641\u0627\u062e\u0631\u0629",
+    "nameEn": "Luxury Studio Headphones",
+    "categoryAr": "\u0635\u0648\u062a\u064a\u0627\u062a",
+    "categoryEn": "Audio",
+    "priceUsd": 450,
+    "summaryAr": "\u0635\u0648\u062a \u0646\u0642\u064a \u0648\u062a\u0635\u0645\u064a\u0645 \u062f\u0627\u0643\u0646 \u0623\u0646\u064a\u0642",
+    "summaryEn": "Crisp sound with sleek dark design",
+    "defaultFinish": "obsidian_brass",
+    "meshUrl": "/api/saql/media/meshes/luxury_studio_headphones_49c5.json",
+    "vertexCount": 5987,
+    "triangleCount": 10496,
+    "meshSha256": "0a701b642e37ab2f",
+    "finishes": [
+      {
+        "id": "obsidian_brass",
+        "nameAr": "\u0633\u0628\u062c \u0648\u0646\u062d\u0627\u0633 24K",
+        "nameEn": "Obsidian & 24K Brass",
+        "bodyColor": [
+          0.08,
+          0.09,
+          0.11
+        ],
+        "accentColor": [
+          0.86,
+          0.66,
+          0.28
+        ],
+        "detailColor": [
+          0.16,
+          0.28,
+          0.46
+        ],
+        "metalness": 0.72,
+        "roughness": 0.22,
+        "bgTop": [
+          0.12,
+          0.13,
+          0.17
+        ],
+        "bgBottom": [
+          0.02,
+          0.022,
+          0.03
+        ],
+        "swatchHex": "#14171C"
+      },
+      {
+        "id": "ivory_bronze",
+        "nameAr": "\u0639\u0627\u062c\u064a \u0648\u0628\u0631\u0648\u0646\u0632",
+        "nameEn": "Ivory & Bronze",
+        "bodyColor": [
+          0.86,
+          0.82,
+          0.75
+        ],
+        "accentColor": [
+          0.7,
+          0.48,
+          0.26
+        ],
+        "detailColor": [
+          0.24,
+          0.24,
+          0.28
+        ],
+        "metalness": 0.18,
+        "roughness": 0.32,
+        "bgTop": [
+          0.16,
+          0.14,
+          0.12
+        ],
+        "bgBottom": [
+          0.035,
+          0.03,
+          0.024
+        ],
+        "swatchHex": "#DBD1BF"
+      },
+      {
+        "id": "slate_titanium",
+        "nameAr": "\u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645 \u0645\u0635\u0642\u0648\u0644",
+        "nameEn": "Brushed Titanium",
+        "bodyColor": [
+          0.22,
+          0.24,
+          0.28
+        ],
+        "accentColor": [
+          0.82,
+          0.85,
+          0.9
+        ],
+        "detailColor": [
+          0.14,
+          0.24,
+          0.4
+        ],
+        "metalness": 0.84,
+        "roughness": 0.2,
+        "bgTop": [
+          0.1,
+          0.13,
+          0.18
+        ],
+        "bgBottom": [
+          0.02,
+          0.025,
+          0.038
+        ],
+        "swatchHex": "#383D47"
+      }
+    ],
+    "renderedViews": {
+      "obsidian_brass": {
+        "thumb": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__thumb.png",
+        "profile": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__profile.png",
+        "hero": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__hero.png",
+        "detail": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__detail.png"
+      },
+      "ivory_bronze": {
+        "hero": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__hero.png",
+        "thumb": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__thumb.png",
+        "profile": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__profile.png",
+        "detail": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__detail.png"
+      },
+      "slate_titanium": {
+        "hero": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__hero.png",
+        "thumb": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__thumb.png",
+        "detail": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__detail.png",
+        "profile": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__profile.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "obsidian_brass",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__thumb.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 320,
+        "height": 240,
+        "bytes": 34985,
+        "sha256": "8bd8230941fa7a7a"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "obsidian_brass",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__profile.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 74927,
+        "sha256": "fb47ad3e38fc8f8d"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "obsidian_brass",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__hero.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 80850,
+        "sha256": "5f771e8b33098af5"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "obsidian_brass",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__obsidian_brass__detail.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 90204,
+        "sha256": "350d85103bd85b98"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "ivory_bronze",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__hero.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 91815,
+        "sha256": "2379b25ec035eca5"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "ivory_bronze",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__thumb.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 320,
+        "height": 240,
+        "bytes": 38572,
+        "sha256": "985fde500cd35779"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "ivory_bronze",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__profile.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 81363,
+        "sha256": "61f68ebda38c593f"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "ivory_bronze",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__ivory_bronze__detail.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 106926,
+        "sha256": "f9bbecdb8136b49b"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "slate_titanium",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__hero.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 89027,
+        "sha256": "ccb3de11164574a7"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "slate_titanium",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__thumb.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 320,
+        "height": 240,
+        "bytes": 37991,
+        "sha256": "04b9c1395dea681a"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "slate_titanium",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__detail.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 99024,
+        "sha256": "63bd70f246425c3f"
+      },
+      {
+        "productId": "luxury_studio_headphones_49c5",
+        "finishId": "slate_titanium",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/luxury_studio_headphones_49c5__slate_titanium__profile.png",
+        "source": "saql/ai_synth.cpp::luxury_studio_headphones_49c5",
+        "width": 640,
+        "height": 420,
+        "bytes": 81437,
+        "sha256": "4945c76debe58504"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Luxury Studio Headphones (luxury_studio_headphones_49c5)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_luxury_studio_headphones_49c5() {\n  Mesh m;\n  { // Primitive #1 (TUBE, material slot 0)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.580f, 0.720f, 0.000f}, {-0.520f, 1.180f, 0.000f}, {0.000f, 1.380f, 0.000f}, {0.520f, 1.180f, 0.000f}, {0.580f, 0.720f, 0.000f}}, 0.078f, 0.078f, 36, 16, 0);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {-0.580f, 0.740f, 0.000f}, {-0.560f, 0.420f, 0.000f}, 0.036f, 0.032f, 20, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.580f, 0.740f, 0.000f}, {0.560f, 0.420f, 0.000f}, 0.036f, 0.032f, 20, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.160f, 0.320f, 0.280f}, 20, 32, 0);\n    m.appendTransformed(sub, {-0.500f, 0.360f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.160f, 0.320f, 0.280f}, 20, 32, 0);\n    m.appendTransformed(sub, {0.500f, 0.360f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #6 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.220f, 0.090f, 360.0f, 40, 16, 2);\n    m.appendTransformed(sub, {-0.360f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #7 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.220f, 0.090f, 360.0f, 40, 16, 2);\n    m.appendTransformed(sub, {0.360f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #8 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.190f, 0.025f, 360.0f, 36, 12, 1);\n    m.appendTransformed(sub, {-0.630f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #9 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.190f, 0.025f, 360.0f, 36, 12, 1);\n    m.appendTransformed(sub, {0.630f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #10 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, -0.060f, 0.000f}, {0.000f, 0.020f, 0.000f}, 0.560f, 0.520f, 44, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "ai_cpp17",
+    "createdAt": "2026-12-28T15:34:50.201Z",
+    "matType": 3
+  },
+  {
+    "id": "cantilever_desk_lamp_bf0d",
+    "nameAr": "\u0645\u0635\u0628\u0627\u062d \u0645\u0639\u0645\u0627\u0631\u064a \u0643\u0627\u0628\u0648\u0644\u064a",
+    "nameEn": "Cantilever Desk Lamp",
+    "categoryAr": "\u0625\u0636\u0627\u0621\u0629 \u0645\u0639\u0645\u0627\u0631\u064a\u0629",
+    "categoryEn": "Lighting",
+    "priceUsd": 420,
+    "summaryAr": "\u0645\u0635\u0628\u0627\u062d \u0645\u0643\u062a\u0628\u064a \u0628\u0630\u0631\u0627\u0639 \u0646\u062d\u0627\u0633\u064a \u0645\u0646\u062d\u0646\u064a \u0648\u0645\u0648\u0632\u0639 \u0625\u0636\u0627\u0621\u0629 \u062f\u0627\u0641\u0626.",
+    "summaryEn": "Architectural desk lamp with curved brass arm and warm opal diffuser.",
+    "defaultFinish": "obsidian_brass",
+    "meshUrl": "/api/saql/media/meshes/cantilever_desk_lamp_bf0d.json",
+    "vertexCount": 1818,
+    "triangleCount": 2624,
+    "meshSha256": "956deb83318e4ef1",
+    "finishes": [
+      {
+        "id": "obsidian_brass",
+        "nameAr": "\u0623\u0648\u0628\u0633\u064a\u062f\u064a\u0627\u0646 \u0648\u0646\u062d\u0627\u0633",
+        "nameEn": "Obsidian Brass",
+        "bodyColor": [
+          0.1,
+          0.11,
+          0.13
+        ],
+        "accentColor": [
+          0.85,
+          0.65,
+          0.28
+        ],
+        "detailColor": [
+          0.22,
+          0.3,
+          0.42
+        ],
+        "metalness": 0.72,
+        "roughness": 0.24,
+        "bgTop": [
+          0.12,
+          0.13,
+          0.17
+        ],
+        "bgBottom": [
+          0.02,
+          0.024,
+          0.035
+        ],
+        "swatchHex": "#1A1C22"
+      },
+      {
+        "id": "ivory_bronze",
+        "nameAr": "\u0639\u0627\u062c\u064a \u0648\u0628\u0631\u0648\u0646\u0632",
+        "nameEn": "Ivory Bronze",
+        "bodyColor": [
+          0.86,
+          0.82,
+          0.75
+        ],
+        "accentColor": [
+          0.68,
+          0.48,
+          0.28
+        ],
+        "detailColor": [
+          0.3,
+          0.28,
+          0.26
+        ],
+        "metalness": 0.22,
+        "roughness": 0.34,
+        "bgTop": [
+          0.16,
+          0.14,
+          0.12
+        ],
+        "bgBottom": [
+          0.035,
+          0.03,
+          0.026
+        ],
+        "swatchHex": "#DBD1BF"
+      },
+      {
+        "id": "emerald_gold",
+        "nameAr": "\u0632\u0645\u0631\u062f \u0648\u0630\u0647\u0628",
+        "nameEn": "Emerald Gold",
+        "bodyColor": [
+          0.08,
+          0.26,
+          0.21
+        ],
+        "accentColor": [
+          0.88,
+          0.72,
+          0.36
+        ],
+        "detailColor": [
+          0.84,
+          0.88,
+          0.85
+        ],
+        "metalness": 0.56,
+        "roughness": 0.26,
+        "bgTop": [
+          0.06,
+          0.15,
+          0.13
+        ],
+        "bgBottom": [
+          0.015,
+          0.035,
+          0.03
+        ],
+        "swatchHex": "#144235"
+      }
+    ],
+    "renderedViews": {
+      "obsidian_brass": {
+        "thumb": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__thumb.png",
+        "hero": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__hero.png",
+        "profile": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__profile.png",
+        "detail": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__detail.png"
+      },
+      "ivory_bronze": {
+        "hero": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__hero.png",
+        "thumb": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__thumb.png",
+        "profile": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__profile.png",
+        "detail": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__detail.png"
+      },
+      "emerald_gold": {
+        "hero": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__hero.png",
+        "thumb": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__thumb.png",
+        "profile": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__profile.png",
+        "detail": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__detail.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "obsidian_brass",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__thumb.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 320,
+        "height": 240,
+        "bytes": 32657,
+        "sha256": "58c50c33b0a7344f"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "obsidian_brass",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__hero.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 75215,
+        "sha256": "c6dcc04efa06f203"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "obsidian_brass",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__profile.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 69503,
+        "sha256": "6cbd4b5276854adf"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "ivory_bronze",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__hero.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 78954,
+        "sha256": "258212b3f90ed038"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "obsidian_brass",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__obsidian_brass__detail.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 78958,
+        "sha256": "f1ce787cb7d70653"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "ivory_bronze",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__thumb.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 320,
+        "height": 240,
+        "bytes": 34421,
+        "sha256": "722ed0435d574476"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "ivory_bronze",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__profile.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 70363,
+        "sha256": "9ad1a5f23ee5def9"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "ivory_bronze",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__ivory_bronze__detail.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 86330,
+        "sha256": "19be0e9f39efba37"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "emerald_gold",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__hero.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 87670,
+        "sha256": "3aaf0659ebf78ba1"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "emerald_gold",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__thumb.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 320,
+        "height": 240,
+        "bytes": 37841,
+        "sha256": "78678be4d71e9a03"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "emerald_gold",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__profile.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 80305,
+        "sha256": "ddd90f3d5b608a80"
+      },
+      {
+        "productId": "cantilever_desk_lamp_bf0d",
+        "finishId": "emerald_gold",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/cantilever_desk_lamp_bf0d__emerald_gold__detail.png",
+        "source": "saql/ai_synth.cpp::cantilever_desk_lamp_bf0d",
+        "width": 640,
+        "height": 420,
+        "bytes": 92957,
+        "sha256": "7f1eeb7f76abe78d"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Cantilever Desk Lamp (cantilever_desk_lamp_bf0d)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_cantilever_desk_lamp_bf0d() {\n  Mesh m;\n  { // Primitive #1 (CYL, material slot 0)\n    Mesh sub;\n    addCylinderLocal(sub, {-0.220f, 0.000f, 0.000f}, {-0.220f, 0.120f, 0.000f}, 0.440f, 0.420f, 44, 0);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {-0.220f, 0.120f, 0.000f}, {-0.220f, 0.170f, 0.000f}, 0.360f, 0.340f, 44, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (TUBE, material slot 1)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.220f, 0.150f, 0.000f}, {-0.360f, 0.720f, 0.000f}, {-0.240f, 1.240f, 0.000f}, {0.220f, 1.260f, 0.000f}, {0.340f, 1.040f, 0.000f}}, 0.045f, 0.038f, 32, 14, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (LATHE, material slot 0)\n    Mesh sub;\n    addLatheLocal(sub, {{0.460f, 0.000f}, {0.420f, 0.140f}, {0.220f, 0.340f}, {0.060f, 0.420f}, {0.000f, 0.440f}}, 48, 0, true);\n    m.appendTransformed(sub, {0.340f, 0.620f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 3)\n    Mesh sub;\n    addSphereLocal(sub, {0.160f, 0.140f, 0.160f}, 16, 28, 3);\n    m.appendTransformed(sub, {0.340f, 0.720f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:33:43.055Z",
+    "matType": 3
+  },
+  {
+    "id": "rangefinder_d670",
+    "nameAr": "\u0631\u0627\u0641\u064a\u0646\u062f\u0631",
+    "nameEn": "Rangefinder",
+    "categoryAr": "\u0643\u0627\u0645\u064a\u0631\u0627\u062a \u0643\u0644\u0627\u0633\u064a\u0643\u064a\u0629",
+    "categoryEn": "Classic Cameras",
+    "priceUsd": 1980,
+    "summaryAr": "\u0643\u0627\u0645\u064a\u0631\u0627 \u0631\u064a\u0646\u0641\u064a\u062f\u0631 \u0645\u0646 \u0627\u0644\u0646\u062d\u0627\u0633 \u0627\u0644\u0645\u0635\u0642\u0648\u0644 \u0645\u0639 \u0639\u062f\u0633\u0629 \u0632\u062c\u0627\u062c\u064a\u0629 \u0633\u0627\u0641\u064a\u0631 \u0648\u062d\u0627\u0645\u0644 \u062b\u0644\u0627\u062b\u064a \u0627\u0644\u0642\u0648\u0627\u0626\u0645 \u0645\u062f\u0645\u062c.",
+    "summaryEn": "Polished brass rangefinder camera with sapphire glass lens and integrated tripod mount.",
+    "defaultFinish": "obsidian_brass_02",
+    "meshUrl": "/api/saql/media/meshes/rangefinder_d670.json",
+    "vertexCount": 3037,
+    "triangleCount": 4604,
+    "meshSha256": "787aff46a7001146",
+    "finishes": [
+      {
+        "id": "obsidian_brass_02",
+        "nameAr": "\u0623\u0648\u0646\u0643\u0633 \u0623\u0633\u0648\u062f",
+        "nameEn": "Obsidian Black",
+        "bodyColor": [
+          0.08,
+          0.09,
+          0.11
+        ],
+        "accentColor": [
+          0.86,
+          0.66,
+          0.28
+        ],
+        "detailColor": [
+          0.14,
+          0.28,
+          0.48
+        ],
+        "metalness": 0.72,
+        "roughness": 0.22,
+        "bgTop": [
+          0.12,
+          0.13,
+          0.14
+        ],
+        "bgBottom": [
+          0.025,
+          0.027,
+          0.03
+        ],
+        "swatchHex": "#0A0B0D"
+      },
+      {
+        "id": "brass_accents_02",
+        "nameAr": "\u0646\u062d\u0627\u0633 \u0645\u0637\u0648\u064e\u0651\u0631",
+        "nameEn": "Burnished Brass",
+        "bodyColor": [
+          0.08,
+          0.09,
+          0.11
+        ],
+        "accentColor": [
+          0.86,
+          0.66,
+          0.28
+        ],
+        "detailColor": [
+          0.86,
+          0.66,
+          0.28
+        ],
+        "metalness": 0.94,
+        "roughness": 0.18,
+        "bgTop": [
+          0.12,
+          0.13,
+          0.14
+        ],
+        "bgBottom": [
+          0.025,
+          0.027,
+          0.03
+        ],
+        "swatchHex": "#D6A550"
+      },
+      {
+        "id": "sapphire_detail_02",
+        "nameAr": "\u062a\u0641\u0627\u0635\u064a\u0644 \u0632\u062c\u0627\u062c",
+        "nameEn": "Sapphire Glass Detail",
+        "bodyColor": [
+          0.08,
+          0.09,
+          0.11
+        ],
+        "accentColor": [
+          0.86,
+          0.66,
+          0.28
+        ],
+        "detailColor": [
+          0.14,
+          0.28,
+          0.48
+        ],
+        "metalness": 0.15,
+        "roughness": 0.42,
+        "bgTop": [
+          0.12,
+          0.13,
+          0.14
+        ],
+        "bgBottom": [
+          0.025,
+          0.027,
+          0.03
+        ],
+        "swatchHex": "#0F1C30"
+      }
+    ],
+    "renderedViews": {
+      "obsidian_brass_02": {
+        "thumb": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__thumb.png",
+        "profile": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__profile.png",
+        "hero": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__hero.png",
+        "detail": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__detail.png"
+      },
+      "brass_accents_02": {
+        "hero": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__hero.png",
+        "thumb": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__thumb.png",
+        "profile": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__profile.png",
+        "detail": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__detail.png"
+      },
+      "sapphire_detail_02": {
+        "hero": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__hero.png",
+        "thumb": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__thumb.png",
+        "profile": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__profile.png",
+        "detail": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__detail.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "obsidian_brass_02",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__thumb.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 320,
+        "height": 240,
+        "bytes": 30380,
+        "sha256": "ce28636fb91fb8e9"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "obsidian_brass_02",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__profile.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 57898,
+        "sha256": "e9267b88c256646b"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "obsidian_brass_02",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__hero.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 66880,
+        "sha256": "f12f4ceeb95862e2"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "obsidian_brass_02",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/rangefinder_d670__obsidian_brass_02__detail.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 73134,
+        "sha256": "817ec5c97d423da4"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "brass_accents_02",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__hero.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 67138,
+        "sha256": "54432a9edbbd9417"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "brass_accents_02",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__thumb.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 320,
+        "height": 240,
+        "bytes": 30502,
+        "sha256": "25f3af2613286ea5"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "brass_accents_02",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__profile.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 57412,
+        "sha256": "9cfc214f77313de8"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "brass_accents_02",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/rangefinder_d670__brass_accents_02__detail.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 73338,
+        "sha256": "d87d4b2f7c65d491"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "sapphire_detail_02",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__hero.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 72538,
+        "sha256": "7c80dafa09b8cd5c"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "sapphire_detail_02",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__thumb.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 320,
+        "height": 240,
+        "bytes": 32833,
+        "sha256": "04b4b62c514b473c"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "sapphire_detail_02",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__profile.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 64033,
+        "sha256": "195469a6f0712031"
+      },
+      {
+        "productId": "rangefinder_d670",
+        "finishId": "sapphire_detail_02",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/rangefinder_d670__sapphire_detail_02__detail.png",
+        "source": "saql/ai_synth.cpp::rangefinder_d670",
+        "width": 640,
+        "height": 420,
+        "bytes": 81346,
+        "sha256": "3003bbf9cff943e0"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Rangefinder (rangefinder_d670)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_rangefinder_d670() {\n  Mesh m;\n  { // Primitive #1 (BBOX, material slot 0)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.680f, 0.400f, 0.240f}, 0.080f, 0);\n    m.appendTransformed(sub, {0.000f, 0.420f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (BOX, material slot 1)\n    Mesh sub;\n    addCrispBoxLocal(sub, {0.640f, 0.070f, 0.220f}, 1);\n    m.appendTransformed(sub, {0.000f, 0.800f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.000f, 0.240f}, 0.290f, 0.260f, 44, 1);\n    m.appendTransformed(sub, {0.000f, 0.400f, 0.240f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.255f, 0.026f, 360.0f, 44, 14, 1);\n    m.appendTransformed(sub, {0.000f, 0.400f, 0.450f}, {90.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 2)\n    Mesh sub;\n    addSphereLocal(sub, {0.220f, 0.220f, 0.055f}, 18, 32, 2);\n    m.appendTransformed(sub, {0.000f, 0.400f, 0.470f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #6 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.090f, 0.000f}, 0.110f, 0.105f, 28, 1);\n    m.appendTransformed(sub, {-0.420f, 0.870f, 0.020f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #7 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.050f, 0.000f}, 0.080f, 0.075f, 28, 1);\n    m.appendTransformed(sub, {0.360f, 0.870f, 0.020f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #8 (CYL, material slot 3)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, 0.000f, 0.000f}, {0.000f, 0.020f, 0.000f}, 0.040f, 0.040f, 20, 3);\n    m.appendTransformed(sub, {0.360f, 0.920f, 0.020f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #9 (BBOX, material slot 1)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.260f, 0.100f, 0.200f}, 0.040f, 1);\n    m.appendTransformed(sub, {0.000f, 0.920f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #10 (BBOX, material slot 2)\n    Mesh sub;\n    addBeveledBoxLocal(sub, {0.100f, 0.060f, 0.020f}, 0.015f, 2);\n    m.appendTransformed(sub, {-0.360f, 0.680f, 0.240f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "ai_cpp17",
+    "createdAt": "2026-12-28T15:13:51.080Z",
+    "matType": 0
+  },
+  {
+    "id": "studio_headphones_h4",
+    "nameAr": "\u0633\u0645\u0627\u0639\u0627\u062a \u0627\u0633\u062a\u0648\u062f\u064a\u0648 H4",
+    "nameEn": "Studio Headphones H4",
+    "categoryAr": "\u0635\u0648\u062a\u064a\u0627\u062a \u0641\u0627\u062e\u0631\u0629",
+    "categoryEn": "Precision Audio",
+    "priceUsd": 540,
+    "summaryAr": "\u0642\u0648\u0633 \u0631\u0623\u0633 \u0645\u0646\u062d\u0646\u064d \u0628\u0633\u0644\u0627\u0633\u0629 \u0645\u0639 \u0648\u0633\u0627\u0626\u062f \u0647\u0648\u0627\u0626\u064a\u0629 \u062f\u0627\u0626\u0631\u064a\u0629 \u0648\u0623\u063a\u0637\u064a\u0629 \u0623\u0644\u0648\u0645\u0646\u064a\u0648\u0645 \u0645\u0624\u0643\u0633\u062f \u0628\u062d\u0644\u0642\u0627\u062a \u0646\u062d\u0627\u0633\u064a\u0629.",
+    "summaryEn": "Sculpted Catmull-Rom headband with plush acoustic ear cushions and brass driver rings.",
+    "defaultFinish": "graphite_gold",
+    "meshUrl": "/api/saql/media/meshes/studio_headphones_h4.json",
+    "vertexCount": 5987,
+    "triangleCount": 10496,
+    "meshSha256": "0a701b642e37ab2f",
+    "finishes": [
+      {
+        "id": "graphite_gold",
+        "nameAr": "\u063a\u0631\u0627\u0641\u064a\u062a \u0648\u0630\u0647\u0628",
+        "nameEn": "Graphite Gold",
+        "bodyColor": [
+          0.12,
+          0.13,
+          0.16
+        ],
+        "accentColor": [
+          0.86,
+          0.66,
+          0.3
+        ],
+        "detailColor": [
+          0.22,
+          0.22,
+          0.24
+        ],
+        "metalness": 0.72,
+        "roughness": 0.24,
+        "bgTop": [
+          0.11,
+          0.13,
+          0.17
+        ],
+        "bgBottom": [
+          0.02,
+          0.024,
+          0.035
+        ],
+        "swatchHex": "#1F2129"
+      },
+      {
+        "id": "sand_aluminum",
+        "nameAr": "\u0631\u0645\u0644\u064a \u0648\u0623\u0644\u0648\u0645\u0646\u064a\u0648\u0645",
+        "nameEn": "Sand Aluminum",
+        "bodyColor": [
+          0.78,
+          0.73,
+          0.66
+        ],
+        "accentColor": [
+          0.78,
+          0.8,
+          0.84
+        ],
+        "detailColor": [
+          0.46,
+          0.4,
+          0.35
+        ],
+        "metalness": 0.65,
+        "roughness": 0.22,
+        "bgTop": [
+          0.15,
+          0.14,
+          0.13
+        ],
+        "bgBottom": [
+          0.03,
+          0.028,
+          0.024
+        ],
+        "swatchHex": "#C7BAA8"
+      },
+      {
+        "id": "forest_copper",
+        "nameAr": "\u0623\u062e\u0636\u0631 \u063a\u0627\u0628\u0627\u062a \u0648\u0646\u062d\u0627\u0633",
+        "nameEn": "Forest Copper",
+        "bodyColor": [
+          0.07,
+          0.22,
+          0.18
+        ],
+        "accentColor": [
+          0.78,
+          0.5,
+          0.3
+        ],
+        "detailColor": [
+          0.14,
+          0.2,
+          0.17
+        ],
+        "metalness": 0.58,
+        "roughness": 0.24,
+        "bgTop": [
+          0.06,
+          0.13,
+          0.11
+        ],
+        "bgBottom": [
+          0.015,
+          0.028,
+          0.024
+        ],
+        "swatchHex": "#12382E"
+      }
+    ],
+    "renderedViews": {
+      "graphite_gold": {
+        "thumb": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__thumb.png",
+        "profile": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__profile.png",
+        "hero": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__hero.png",
+        "detail": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__detail.png"
+      },
+      "sand_aluminum": {
+        "hero": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__hero.png",
+        "thumb": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__thumb.png",
+        "profile": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__profile.png",
+        "detail": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__detail.png"
+      },
+      "forest_copper": {
+        "hero": "/api/saql/media/assets/studio_headphones_h4__forest_copper__hero.png",
+        "thumb": "/api/saql/media/assets/studio_headphones_h4__forest_copper__thumb.png",
+        "detail": "/api/saql/media/assets/studio_headphones_h4__forest_copper__detail.png",
+        "profile": "/api/saql/media/assets/studio_headphones_h4__forest_copper__profile.png"
+      }
+    },
+    "assets": [
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "graphite_gold",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__thumb.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 320,
+        "height": 240,
+        "bytes": 35534,
+        "sha256": "255ba1f83af6ead8"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "graphite_gold",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__profile.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 76216,
+        "sha256": "d6059c94d8f4c1bf"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "graphite_gold",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__hero.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 82126,
+        "sha256": "03ca7467a08cb790"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "graphite_gold",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/studio_headphones_h4__graphite_gold__detail.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 91668,
+        "sha256": "0c51fcd992104d1a"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "sand_aluminum",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__hero.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 95137,
+        "sha256": "da29c47d7996a4a8"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "sand_aluminum",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__thumb.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 320,
+        "height": 240,
+        "bytes": 39648,
+        "sha256": "543e4d509882f0d9"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "sand_aluminum",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__profile.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 84529,
+        "sha256": "6402b225876818aa"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "sand_aluminum",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/studio_headphones_h4__sand_aluminum__detail.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 109104,
+        "sha256": "7e319595d841aad5"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "forest_copper",
+        "viewId": "hero",
+        "url": "/api/saql/media/assets/studio_headphones_h4__forest_copper__hero.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 83827,
+        "sha256": "372c35446497b418"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "forest_copper",
+        "viewId": "thumb",
+        "url": "/api/saql/media/assets/studio_headphones_h4__forest_copper__thumb.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 320,
+        "height": 240,
+        "bytes": 35487,
+        "sha256": "c4500a61771ccdff"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "forest_copper",
+        "viewId": "detail",
+        "url": "/api/saql/media/assets/studio_headphones_h4__forest_copper__detail.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 93712,
+        "sha256": "f14ea22b120920e5"
+      },
+      {
+        "productId": "studio_headphones_h4",
+        "finishId": "forest_copper",
+        "viewId": "profile",
+        "url": "/api/saql/media/assets/studio_headphones_h4__forest_copper__profile.png",
+        "source": "saql/ai_synth.cpp::studio_headphones_h4",
+        "width": 640,
+        "height": 420,
+        "bytes": 76703,
+        "sha256": "5810e90fd0f06d6d"
+      }
+    ],
+    "cppSource": "// Saql Studio \u2014 Native C++17 Procedural Product Mesh\n// Product: Studio Headphones H4 (studio_headphones_h4)\n// Zero image generators \u2014 2x2 supersampled GGX PBR software rasterizer\n#include \"ai_synth_primitives.hpp\"\n\nMesh build_studio_headphones_h4() {\n  Mesh m;\n  { // Primitive #1 (TUBE, material slot 0)\n    Mesh sub;\n    addTubeLocal(sub, {{-0.580f, 0.720f, 0.000f}, {-0.520f, 1.180f, 0.000f}, {0.000f, 1.380f, 0.000f}, {0.520f, 1.180f, 0.000f}, {0.580f, 0.720f, 0.000f}}, 0.080f, 0.080f, 36, 16, 0);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #2 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {-0.580f, 0.740f, 0.000f}, {-0.560f, 0.420f, 0.000f}, 0.036f, 0.032f, 20, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #3 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.580f, 0.740f, 0.000f}, {0.560f, 0.420f, 0.000f}, 0.036f, 0.032f, 20, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #4 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.160f, 0.320f, 0.280f}, 20, 32, 0);\n    m.appendTransformed(sub, {-0.500f, 0.360f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #5 (SPHERE, material slot 0)\n    Mesh sub;\n    addSphereLocal(sub, {0.160f, 0.320f, 0.280f}, 20, 32, 0);\n    m.appendTransformed(sub, {0.500f, 0.360f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  { // Primitive #6 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.220f, 0.090f, 360.0f, 40, 16, 2);\n    m.appendTransformed(sub, {-0.360f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #7 (TORUS, material slot 2)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.220f, 0.090f, 360.0f, 40, 16, 2);\n    m.appendTransformed(sub, {0.360f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #8 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.190f, 0.025f, 360.0f, 36, 12, 1);\n    m.appendTransformed(sub, {-0.630f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #9 (TORUS, material slot 1)\n    Mesh sub;\n    addTorusArcLocal(sub, 0.190f, 0.025f, 360.0f, 36, 12, 1);\n    m.appendTransformed(sub, {0.630f, 0.360f, 0.000f}, {0.0f, 0.0f, 90.0f});\n  }\n  { // Primitive #10 (CYL, material slot 1)\n    Mesh sub;\n    addCylinderLocal(sub, {0.000f, -0.060f, 0.000f}, {0.000f, 0.020f, 0.000f}, 0.560f, 0.520f, 44, 1);\n    m.appendTransformed(sub, {0.000f, 0.000f, 0.000f}, {0.0f, 0.0f, 0.0f});\n  }\n  m.normalizeGroundAndCenter(1.65f);\n  m.recomputeSmoothNormals(0.55f);\n  return m;\n}",
+    "origin": "parametric_cpp17",
+    "createdAt": "2026-12-28T15:13:13.820Z",
+    "matType": 3
+  }
+]

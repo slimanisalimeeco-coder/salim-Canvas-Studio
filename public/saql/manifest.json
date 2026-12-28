@@ -1,0 +1,1697 @@
+{
+  "studio": "Saql | صَقْل",
+  "renderer": "native C++17 procedural mesh & PBR software rasterizer",
+  "buildCommand": "python3 saql/build.py",
+  "sourceFiles": [
+    "saql/product.cpp",
+    "saql/views.json",
+    "saql/build.py"
+  ],
+  "imageGeneratorsUsed": 0,
+  "views": [
+    {
+      "id": "hero",
+      "labelAr": "زاوية البطل",
+      "labelEn": "Hero",
+      "width": 640,
+      "height": 420,
+      "eye": [
+        2.4,
+        1.75,
+        2.8
+      ],
+      "target": [
+        0.0,
+        0.1,
+        0.0
+      ],
+      "fovDeg": 36
+    },
+    {
+      "id": "detail",
+      "labelAr": "تفصيل مقرب",
+      "labelEn": "Detail",
+      "width": 480,
+      "height": 340,
+      "eye": [
+        1.35,
+        1.05,
+        1.55
+      ],
+      "target": [
+        0.0,
+        0.2,
+        0.0
+      ],
+      "fovDeg": 32
+    },
+    {
+      "id": "profile",
+      "labelAr": "زاوية جانبية",
+      "labelEn": "Profile",
+      "width": 480,
+      "height": 340,
+      "eye": [
+        3.2,
+        0.55,
+        0.35
+      ],
+      "target": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "fovDeg": 34
+    },
+    {
+      "id": "thumb",
+      "labelAr": "مصغّرة",
+      "labelEn": "Thumbnail",
+      "width": 240,
+      "height": 180,
+      "eye": [
+        2.25,
+        1.55,
+        2.55
+      ],
+      "target": [
+        0.0,
+        0.1,
+        0.0
+      ],
+      "fovDeg": 36
+    }
+  ],
+  "products": [
+    {
+      "id": "chronograph",
+      "nameAr": "ساعة صَقْل الكرونوغراف",
+      "nameEn": "Saql Chronograph Mk.I",
+      "categoryAr": "ساعات ميكانيكية",
+      "categoryEn": "Horology",
+      "priceUsd": 1480,
+      "summaryAr": "هيكل مخروط بالخراطة الرقمية مع إطار مائل وزجاج محدّب وتفاصيل قرص ثلاثية الأبعاد مصيّرة بالكامل بلغة C++.",
+      "summaryEn": "Lathe-turned architectural case with beveled bezel, recessed dial, radial indices, sculpted hands, and domed sapphire crystal.",
+      "defaultFinish": "obsidian_brass",
+      "finishes": [
+        {
+          "id": "obsidian_brass",
+          "nameAr": "سبج ونحاس مصقول",
+          "nameEn": "Obsidian Brass",
+          "bodyColor": [
+            0.1,
+            0.11,
+            0.13
+          ],
+          "accentColor": [
+            0.85,
+            0.65,
+            0.28
+          ],
+          "detailColor": [
+            0.92,
+            0.88,
+            0.78
+          ],
+          "metalness": 0.88,
+          "roughness": 0.26,
+          "bgTop": [
+            0.06,
+            0.07,
+            0.1
+          ],
+          "bgBottom": [
+            0.02,
+            0.025,
+            0.04
+          ],
+          "swatchHex": "#D9A648"
+        },
+        {
+          "id": "brushed_titanium",
+          "nameAr": "تيتانيوم مصقول",
+          "nameEn": "Brushed Titanium",
+          "bodyColor": [
+            0.64,
+            0.68,
+            0.73
+          ],
+          "accentColor": [
+            0.22,
+            0.62,
+            0.88
+          ],
+          "detailColor": [
+            0.95,
+            0.97,
+            1.0
+          ],
+          "metalness": 0.92,
+          "roughness": 0.3,
+          "bgTop": [
+            0.09,
+            0.11,
+            0.15
+          ],
+          "bgBottom": [
+            0.03,
+            0.04,
+            0.06
+          ],
+          "swatchHex": "#A3AEBA"
+        },
+        {
+          "id": "emerald_steel",
+          "nameAr": "فولاذ زمردي",
+          "nameEn": "Emerald Steel",
+          "bodyColor": [
+            0.07,
+            0.28,
+            0.24
+          ],
+          "accentColor": [
+            0.82,
+            0.74,
+            0.56
+          ],
+          "detailColor": [
+            0.94,
+            0.96,
+            0.92
+          ],
+          "metalness": 0.8,
+          "roughness": 0.24,
+          "bgTop": [
+            0.04,
+            0.09,
+            0.08
+          ],
+          "bgBottom": [
+            0.015,
+            0.03,
+            0.03
+          ],
+          "swatchHex": "#146152"
+        }
+      ],
+      "meshUrl": "/saql/meshes/chronograph.json",
+      "vertexCount": 1639,
+      "triangleCount": 2244,
+      "meshSha256": "0f441abbadc9e7ed",
+      "renderedViews": {
+        "obsidian_brass": {
+          "hero": "/saql/assets/chronograph__obsidian_brass__hero.png",
+          "detail": "/saql/assets/chronograph__obsidian_brass__detail.png",
+          "profile": "/saql/assets/chronograph__obsidian_brass__profile.png",
+          "thumb": "/saql/assets/chronograph__obsidian_brass__thumb.png"
+        },
+        "brushed_titanium": {
+          "hero": "/saql/assets/chronograph__brushed_titanium__hero.png",
+          "detail": "/saql/assets/chronograph__brushed_titanium__detail.png",
+          "profile": "/saql/assets/chronograph__brushed_titanium__profile.png",
+          "thumb": "/saql/assets/chronograph__brushed_titanium__thumb.png"
+        },
+        "emerald_steel": {
+          "hero": "/saql/assets/chronograph__emerald_steel__hero.png",
+          "detail": "/saql/assets/chronograph__emerald_steel__detail.png",
+          "profile": "/saql/assets/chronograph__emerald_steel__profile.png",
+          "thumb": "/saql/assets/chronograph__emerald_steel__thumb.png"
+        }
+      }
+    },
+    {
+      "id": "kettle",
+      "nameAr": "إبريق صَقْل المعماري",
+      "nameEn": "Saql Architectural Kettle",
+      "categoryAr": "أدوات القهوة",
+      "categoryEn": "Pour-Over Vessel",
+      "priceUsd": 340,
+      "summaryAr": "جسم مغزلي منحوت مع فوهة سكب دقيقة ومقبض قوسي متوازن وغطاء متدرّج بمقبض خراطة.",
+      "summaryEn": "Spun hourglass vessel with tapered gooseneck spout, arched structural handle, and stepped finial lid.",
+      "defaultFinish": "matte_basalt",
+      "finishes": [
+        {
+          "id": "matte_basalt",
+          "nameAr": "بازلت مطفي ونحاس",
+          "nameEn": "Matte Basalt",
+          "bodyColor": [
+            0.13,
+            0.13,
+            0.15
+          ],
+          "accentColor": [
+            0.76,
+            0.48,
+            0.28
+          ],
+          "detailColor": [
+            0.22,
+            0.16,
+            0.12
+          ],
+          "metalness": 0.45,
+          "roughness": 0.52,
+          "bgTop": [
+            0.08,
+            0.075,
+            0.085
+          ],
+          "bgBottom": [
+            0.025,
+            0.025,
+            0.03
+          ],
+          "swatchHex": "#C27A47"
+        },
+        {
+          "id": "ivory_ceramic",
+          "nameAr": "خزف عاجي",
+          "nameEn": "Ivory Ceramic",
+          "bodyColor": [
+            0.87,
+            0.84,
+            0.78
+          ],
+          "accentColor": [
+            0.58,
+            0.42,
+            0.24
+          ],
+          "detailColor": [
+            0.24,
+            0.2,
+            0.16
+          ],
+          "metalness": 0.12,
+          "roughness": 0.28,
+          "bgTop": [
+            0.13,
+            0.12,
+            0.11
+          ],
+          "bgBottom": [
+            0.05,
+            0.045,
+            0.04
+          ],
+          "swatchHex": "#DED6C7"
+        },
+        {
+          "id": "cobalt_anodized",
+          "nameAr": "كوبالت مؤكسد",
+          "nameEn": "Cobalt Anodized",
+          "bodyColor": [
+            0.12,
+            0.24,
+            0.48
+          ],
+          "accentColor": [
+            0.84,
+            0.86,
+            0.9
+          ],
+          "detailColor": [
+            0.08,
+            0.14,
+            0.26
+          ],
+          "metalness": 0.82,
+          "roughness": 0.3,
+          "bgTop": [
+            0.05,
+            0.08,
+            0.14
+          ],
+          "bgBottom": [
+            0.02,
+            0.03,
+            0.06
+          ],
+          "swatchHex": "#1F3D7A"
+        }
+      ],
+      "meshUrl": "/saql/meshes/kettle.json",
+      "vertexCount": 2456,
+      "triangleCount": 4320,
+      "meshSha256": "1720e50c9e053c0a",
+      "renderedViews": {
+        "matte_basalt": {
+          "hero": "/saql/assets/kettle__matte_basalt__hero.png",
+          "detail": "/saql/assets/kettle__matte_basalt__detail.png",
+          "profile": "/saql/assets/kettle__matte_basalt__profile.png",
+          "thumb": "/saql/assets/kettle__matte_basalt__thumb.png"
+        },
+        "ivory_ceramic": {
+          "hero": "/saql/assets/kettle__ivory_ceramic__hero.png",
+          "detail": "/saql/assets/kettle__ivory_ceramic__detail.png",
+          "profile": "/saql/assets/kettle__ivory_ceramic__profile.png",
+          "thumb": "/saql/assets/kettle__ivory_ceramic__thumb.png"
+        },
+        "cobalt_anodized": {
+          "hero": "/saql/assets/kettle__cobalt_anodized__hero.png",
+          "detail": "/saql/assets/kettle__cobalt_anodized__detail.png",
+          "profile": "/saql/assets/kettle__cobalt_anodized__profile.png",
+          "thumb": "/saql/assets/kettle__cobalt_anodized__thumb.png"
+        }
+      }
+    },
+    {
+      "id": "speaker",
+      "nameAr": "سمّاعة صَقْل الصامتة",
+      "nameEn": "Saql Acoustic Monolith",
+      "categoryAr": "صوتيات",
+      "categoryEn": "Acoustics",
+      "priceUsd": 890,
+      "summaryAr": "صندوق معماري مشطوف الحواف مع موجّهي صوت متداخلي المخروط وقرص تحكم نحاسي وقواعد عزل.",
+      "summaryEn": "Chamfered acoustic enclosure with concentric dual waveguides, machined rotary dial, and isolation feet.",
+      "defaultFinish": "graphite_gold",
+      "finishes": [
+        {
+          "id": "graphite_gold",
+          "nameAr": "غرافيت وذهب",
+          "nameEn": "Graphite Gold",
+          "bodyColor": [
+            0.14,
+            0.15,
+            0.17
+          ],
+          "accentColor": [
+            0.86,
+            0.67,
+            0.32
+          ],
+          "detailColor": [
+            0.07,
+            0.075,
+            0.085
+          ],
+          "metalness": 0.72,
+          "roughness": 0.38,
+          "bgTop": [
+            0.07,
+            0.08,
+            0.1
+          ],
+          "bgBottom": [
+            0.025,
+            0.03,
+            0.04
+          ],
+          "swatchHex": "#DBAB52"
+        },
+        {
+          "id": "silver_studio",
+          "nameAr": "فضي استوديو",
+          "nameEn": "Studio Silver",
+          "bodyColor": [
+            0.72,
+            0.74,
+            0.78
+          ],
+          "accentColor": [
+            0.16,
+            0.18,
+            0.22
+          ],
+          "detailColor": [
+            0.92,
+            0.45,
+            0.22
+          ],
+          "metalness": 0.88,
+          "roughness": 0.28,
+          "bgTop": [
+            0.09,
+            0.1,
+            0.13
+          ],
+          "bgBottom": [
+            0.03,
+            0.035,
+            0.05
+          ],
+          "swatchHex": "#B8BDC7"
+        },
+        {
+          "id": "terracotta_noir",
+          "nameAr": "طيني داكن",
+          "nameEn": "Terracotta Noir",
+          "bodyColor": [
+            0.56,
+            0.26,
+            0.18
+          ],
+          "accentColor": [
+            0.88,
+            0.76,
+            0.56
+          ],
+          "detailColor": [
+            0.1,
+            0.08,
+            0.07
+          ],
+          "metalness": 0.35,
+          "roughness": 0.5,
+          "bgTop": [
+            0.1,
+            0.06,
+            0.05
+          ],
+          "bgBottom": [
+            0.035,
+            0.02,
+            0.02
+          ],
+          "swatchHex": "#8F422E"
+        }
+      ],
+      "meshUrl": "/saql/meshes/speaker.json",
+      "vertexCount": 847,
+      "triangleCount": 1320,
+      "meshSha256": "ad25a3385e0dc8ef",
+      "renderedViews": {
+        "graphite_gold": {
+          "hero": "/saql/assets/speaker__graphite_gold__hero.png",
+          "detail": "/saql/assets/speaker__graphite_gold__detail.png",
+          "profile": "/saql/assets/speaker__graphite_gold__profile.png",
+          "thumb": "/saql/assets/speaker__graphite_gold__thumb.png"
+        },
+        "silver_studio": {
+          "hero": "/saql/assets/speaker__silver_studio__hero.png",
+          "detail": "/saql/assets/speaker__silver_studio__detail.png",
+          "profile": "/saql/assets/speaker__silver_studio__profile.png",
+          "thumb": "/saql/assets/speaker__silver_studio__thumb.png"
+        },
+        "terracotta_noir": {
+          "hero": "/saql/assets/speaker__terracotta_noir__hero.png",
+          "detail": "/saql/assets/speaker__terracotta_noir__detail.png",
+          "profile": "/saql/assets/speaker__terracotta_noir__profile.png",
+          "thumb": "/saql/assets/speaker__terracotta_noir__thumb.png"
+        }
+      }
+    },
+    {
+      "id": "flacon",
+      "nameAr": "قارورة صَقْل المعمارية",
+      "nameEn": "Saql Faceted Flacon",
+      "categoryAr": "عطور",
+      "categoryEn": "Fragrance",
+      "priceUsd": 225,
+      "summaryAr": "زجاج مضلّع من اثني عشر وجهاً مع عنق متدرّج وسدادة هندسية ثقيلة بلمعة مصيّرة فيزيائياً.",
+      "summaryEn": "Twelve-faceted architectural decanter with stepped collar ring and weighted geometric cap.",
+      "defaultFinish": "amber_obsidian",
+      "finishes": [
+        {
+          "id": "amber_obsidian",
+          "nameAr": "عنبر وسبج",
+          "nameEn": "Amber Obsidian",
+          "bodyColor": [
+            0.76,
+            0.42,
+            0.12
+          ],
+          "accentColor": [
+            0.09,
+            0.09,
+            0.11
+          ],
+          "detailColor": [
+            0.94,
+            0.78,
+            0.42
+          ],
+          "metalness": 0.42,
+          "roughness": 0.14,
+          "bgTop": [
+            0.11,
+            0.07,
+            0.04
+          ],
+          "bgBottom": [
+            0.03,
+            0.02,
+            0.015
+          ],
+          "swatchHex": "#C26B1F"
+        },
+        {
+          "id": "glacier_chrome",
+          "nameAr": "جليد وكروم",
+          "nameEn": "Glacier Chrome",
+          "bodyColor": [
+            0.46,
+            0.72,
+            0.84
+          ],
+          "accentColor": [
+            0.78,
+            0.82,
+            0.88
+          ],
+          "detailColor": [
+            0.94,
+            0.98,
+            1.0
+          ],
+          "metalness": 0.55,
+          "roughness": 0.12,
+          "bgTop": [
+            0.05,
+            0.09,
+            0.13
+          ],
+          "bgBottom": [
+            0.02,
+            0.035,
+            0.05
+          ],
+          "swatchHex": "#75B8D6"
+        },
+        {
+          "id": "rose_bronze",
+          "nameAr": "برونز وردي",
+          "nameEn": "Rose Bronze",
+          "bodyColor": [
+            0.72,
+            0.42,
+            0.44
+          ],
+          "accentColor": [
+            0.8,
+            0.6,
+            0.44
+          ],
+          "detailColor": [
+            0.96,
+            0.86,
+            0.82
+          ],
+          "metalness": 0.62,
+          "roughness": 0.16,
+          "bgTop": [
+            0.11,
+            0.06,
+            0.07
+          ],
+          "bgBottom": [
+            0.035,
+            0.02,
+            0.025
+          ],
+          "swatchHex": "#B86B70"
+        }
+      ],
+      "meshUrl": "/saql/meshes/flacon.json",
+      "vertexCount": 444,
+      "triangleCount": 628,
+      "meshSha256": "a76e32d0b1a2b3c6",
+      "renderedViews": {
+        "amber_obsidian": {
+          "hero": "/saql/assets/flacon__amber_obsidian__hero.png",
+          "detail": "/saql/assets/flacon__amber_obsidian__detail.png",
+          "profile": "/saql/assets/flacon__amber_obsidian__profile.png",
+          "thumb": "/saql/assets/flacon__amber_obsidian__thumb.png"
+        },
+        "glacier_chrome": {
+          "hero": "/saql/assets/flacon__glacier_chrome__hero.png",
+          "detail": "/saql/assets/flacon__glacier_chrome__detail.png",
+          "profile": "/saql/assets/flacon__glacier_chrome__profile.png",
+          "thumb": "/saql/assets/flacon__glacier_chrome__thumb.png"
+        },
+        "rose_bronze": {
+          "hero": "/saql/assets/flacon__rose_bronze__hero.png",
+          "detail": "/saql/assets/flacon__rose_bronze__detail.png",
+          "profile": "/saql/assets/flacon__rose_bronze__profile.png",
+          "thumb": "/saql/assets/flacon__rose_bronze__thumb.png"
+        }
+      }
+    },
+    {
+      "id": "lamp",
+      "nameAr": "مصباح صَقْل المعماري",
+      "nameEn": "Saql Cantilever Lamp",
+      "categoryAr": "إضاءة وديكور",
+      "categoryEn": "Lighting",
+      "priceUsd": 520,
+      "summaryAr": "قاعدة حجرية متدرّجة مع ذراع منحنية من النحاس ومظلة مخروطية مخروطة بالخراطة الرقمية ومشتّت ضوء أوبال.",
+      "summaryEn": "Stepped architectural plinth, swept brass cantilever arm, spun conical shade, and satin opal diffuser dome.",
+      "defaultFinish": "obsidian_brass",
+      "finishes": [
+        {
+          "id": "obsidian_brass",
+          "nameAr": "سبج ونحاس دافئ",
+          "nameEn": "Obsidian Brass",
+          "bodyColor": [
+            0.11,
+            0.11,
+            0.13
+          ],
+          "accentColor": [
+            0.86,
+            0.66,
+            0.3
+          ],
+          "detailColor": [
+            0.98,
+            0.9,
+            0.72
+          ],
+          "metalness": 0.62,
+          "roughness": 0.32,
+          "bgTop": [
+            0.09,
+            0.08,
+            0.06
+          ],
+          "bgBottom": [
+            0.025,
+            0.022,
+            0.02
+          ],
+          "swatchHex": "#DCA84D"
+        },
+        {
+          "id": "linen_bronze",
+          "nameAr": "كتان وبرونز",
+          "nameEn": "Linen Bronze",
+          "bodyColor": [
+            0.84,
+            0.8,
+            0.73
+          ],
+          "accentColor": [
+            0.56,
+            0.38,
+            0.22
+          ],
+          "detailColor": [
+            1.0,
+            0.94,
+            0.8
+          ],
+          "metalness": 0.22,
+          "roughness": 0.44,
+          "bgTop": [
+            0.12,
+            0.11,
+            0.09
+          ],
+          "bgBottom": [
+            0.04,
+            0.036,
+            0.03
+          ],
+          "swatchHex": "#D6CCBA"
+        },
+        {
+          "id": "forest_gold",
+          "nameAr": "أخضر غابات وذهب",
+          "nameEn": "Forest Gold",
+          "bodyColor": [
+            0.08,
+            0.24,
+            0.19
+          ],
+          "accentColor": [
+            0.85,
+            0.72,
+            0.42
+          ],
+          "detailColor": [
+            0.99,
+            0.93,
+            0.78
+          ],
+          "metalness": 0.55,
+          "roughness": 0.3,
+          "bgTop": [
+            0.04,
+            0.08,
+            0.07
+          ],
+          "bgBottom": [
+            0.015,
+            0.03,
+            0.025
+          ],
+          "swatchHex": "#163D30"
+        }
+      ],
+      "meshUrl": "/saql/meshes/lamp.json",
+      "vertexCount": 2017,
+      "triangleCount": 3600,
+      "meshSha256": "29dd845512424e26",
+      "renderedViews": {
+        "obsidian_brass": {
+          "hero": "/saql/assets/lamp__obsidian_brass__hero.png",
+          "detail": "/saql/assets/lamp__obsidian_brass__detail.png",
+          "profile": "/saql/assets/lamp__obsidian_brass__profile.png",
+          "thumb": "/saql/assets/lamp__obsidian_brass__thumb.png"
+        },
+        "linen_bronze": {
+          "hero": "/saql/assets/lamp__linen_bronze__hero.png",
+          "detail": "/saql/assets/lamp__linen_bronze__detail.png",
+          "profile": "/saql/assets/lamp__linen_bronze__profile.png",
+          "thumb": "/saql/assets/lamp__linen_bronze__thumb.png"
+        },
+        "forest_gold": {
+          "hero": "/saql/assets/lamp__forest_gold__hero.png",
+          "detail": "/saql/assets/lamp__forest_gold__detail.png",
+          "profile": "/saql/assets/lamp__forest_gold__profile.png",
+          "thumb": "/saql/assets/lamp__forest_gold__thumb.png"
+        }
+      }
+    },
+    {
+      "id": "eyewear",
+      "nameAr": "نظارات صَقْل الهندسية",
+      "nameEn": "Saql Sculpted Frames",
+      "categoryAr": "أزياء ونظارات",
+      "categoryEn": "Eyewear",
+      "priceUsd": 295,
+      "summaryAr": "إطاران هندسيان منحوتان بجسر معدني مزدوج وأذرع متوازنة ومفصلات دقيقة وعدسات داكنة مصيّرة بلغة C++.",
+      "summaryEn": "Beveled squircle architectural frames with double machined bridge, balanced temples, and tinted optical lenses.",
+      "defaultFinish": "tortoise_gold",
+      "finishes": [
+        {
+          "id": "tortoise_gold",
+          "nameAr": "عنبر داكن وذهب",
+          "nameEn": "Amber Tortoise",
+          "bodyColor": [
+            0.22,
+            0.12,
+            0.07
+          ],
+          "accentColor": [
+            0.86,
+            0.68,
+            0.34
+          ],
+          "detailColor": [
+            0.16,
+            0.19,
+            0.22
+          ],
+          "metalness": 0.38,
+          "roughness": 0.18,
+          "bgTop": [
+            0.1,
+            0.07,
+            0.05
+          ],
+          "bgBottom": [
+            0.03,
+            0.02,
+            0.018
+          ],
+          "swatchHex": "#8C5835"
+        },
+        {
+          "id": "matte_slate",
+          "nameAr": "أردوازي مطفي",
+          "nameEn": "Matte Slate",
+          "bodyColor": [
+            0.15,
+            0.17,
+            0.2
+          ],
+          "accentColor": [
+            0.76,
+            0.8,
+            0.86
+          ],
+          "detailColor": [
+            0.12,
+            0.24,
+            0.34
+          ],
+          "metalness": 0.58,
+          "roughness": 0.42,
+          "bgTop": [
+            0.07,
+            0.09,
+            0.12
+          ],
+          "bgBottom": [
+            0.02,
+            0.03,
+            0.045
+          ],
+          "swatchHex": "#4B5663"
+        },
+        {
+          "id": "crystal_sand",
+          "nameAr": "رملي شفاف وكروم",
+          "nameEn": "Crystal Sand",
+          "bodyColor": [
+            0.78,
+            0.72,
+            0.62
+          ],
+          "accentColor": [
+            0.82,
+            0.84,
+            0.88
+          ],
+          "detailColor": [
+            0.36,
+            0.26,
+            0.18
+          ],
+          "metalness": 0.25,
+          "roughness": 0.14,
+          "bgTop": [
+            0.11,
+            0.1,
+            0.09
+          ],
+          "bgBottom": [
+            0.04,
+            0.036,
+            0.032
+          ],
+          "swatchHex": "#C7B89E"
+        }
+      ],
+      "meshUrl": "/saql/meshes/eyewear.json",
+      "vertexCount": 1170,
+      "triangleCount": 1856,
+      "meshSha256": "e7f2992a931aa066",
+      "renderedViews": {
+        "tortoise_gold": {
+          "hero": "/saql/assets/eyewear__tortoise_gold__hero.png",
+          "detail": "/saql/assets/eyewear__tortoise_gold__detail.png",
+          "profile": "/saql/assets/eyewear__tortoise_gold__profile.png",
+          "thumb": "/saql/assets/eyewear__tortoise_gold__thumb.png"
+        },
+        "matte_slate": {
+          "hero": "/saql/assets/eyewear__matte_slate__hero.png",
+          "detail": "/saql/assets/eyewear__matte_slate__detail.png",
+          "profile": "/saql/assets/eyewear__matte_slate__profile.png",
+          "thumb": "/saql/assets/eyewear__matte_slate__thumb.png"
+        },
+        "crystal_sand": {
+          "hero": "/saql/assets/eyewear__crystal_sand__hero.png",
+          "detail": "/saql/assets/eyewear__crystal_sand__detail.png",
+          "profile": "/saql/assets/eyewear__crystal_sand__profile.png",
+          "thumb": "/saql/assets/eyewear__crystal_sand__thumb.png"
+        }
+      }
+    }
+  ],
+  "assets": [
+    {
+      "productId": "chronograph",
+      "finishId": "obsidian_brass",
+      "viewId": "hero",
+      "url": "/saql/assets/chronograph__obsidian_brass__hero.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 640,
+      "height": 420,
+      "bytes": 122482,
+      "sha256": "b73ea2d1c06d4d12"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "obsidian_brass",
+      "viewId": "detail",
+      "url": "/saql/assets/chronograph__obsidian_brass__detail.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 480,
+      "height": 340,
+      "bytes": 136237,
+      "sha256": "2ab8345123a3a615"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "obsidian_brass",
+      "viewId": "profile",
+      "url": "/saql/assets/chronograph__obsidian_brass__profile.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 480,
+      "height": 340,
+      "bytes": 80601,
+      "sha256": "c46f4c791ddf3e9b"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "obsidian_brass",
+      "viewId": "thumb",
+      "url": "/saql/assets/chronograph__obsidian_brass__thumb.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 240,
+      "height": 180,
+      "bytes": 36466,
+      "sha256": "15e163d3c1f827af"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "brushed_titanium",
+      "viewId": "hero",
+      "url": "/saql/assets/chronograph__brushed_titanium__hero.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 640,
+      "height": 420,
+      "bytes": 157732,
+      "sha256": "e87a80019cba5c43"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "brushed_titanium",
+      "viewId": "detail",
+      "url": "/saql/assets/chronograph__brushed_titanium__detail.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 480,
+      "height": 340,
+      "bytes": 194398,
+      "sha256": "8ce8c88268f87465"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "brushed_titanium",
+      "viewId": "profile",
+      "url": "/saql/assets/chronograph__brushed_titanium__profile.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 480,
+      "height": 340,
+      "bytes": 97482,
+      "sha256": "9663d31b08265763"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "brushed_titanium",
+      "viewId": "thumb",
+      "url": "/saql/assets/chronograph__brushed_titanium__thumb.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 240,
+      "height": 180,
+      "bytes": 45811,
+      "sha256": "fc8f352e69003933"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "emerald_steel",
+      "viewId": "hero",
+      "url": "/saql/assets/chronograph__emerald_steel__hero.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 640,
+      "height": 420,
+      "bytes": 135860,
+      "sha256": "3b2bcf35a9d9084b"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "emerald_steel",
+      "viewId": "detail",
+      "url": "/saql/assets/chronograph__emerald_steel__detail.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 480,
+      "height": 340,
+      "bytes": 155922,
+      "sha256": "679512a9ec7247bc"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "emerald_steel",
+      "viewId": "profile",
+      "url": "/saql/assets/chronograph__emerald_steel__profile.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 480,
+      "height": 340,
+      "bytes": 86671,
+      "sha256": "e1063d9b24deb669"
+    },
+    {
+      "productId": "chronograph",
+      "finishId": "emerald_steel",
+      "viewId": "thumb",
+      "url": "/saql/assets/chronograph__emerald_steel__thumb.png",
+      "source": "saql/product.cpp::chronograph",
+      "width": 240,
+      "height": 180,
+      "bytes": 40330,
+      "sha256": "0059902569046312"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "matte_basalt",
+      "viewId": "hero",
+      "url": "/saql/assets/kettle__matte_basalt__hero.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 640,
+      "height": 420,
+      "bytes": 81989,
+      "sha256": "ca5309b0a9528f48"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "matte_basalt",
+      "viewId": "detail",
+      "url": "/saql/assets/kettle__matte_basalt__detail.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 480,
+      "height": 340,
+      "bytes": 99323,
+      "sha256": "bb4fff27ba6eff1c"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "matte_basalt",
+      "viewId": "profile",
+      "url": "/saql/assets/kettle__matte_basalt__profile.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 480,
+      "height": 340,
+      "bytes": 69929,
+      "sha256": "78431849d0671771"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "matte_basalt",
+      "viewId": "thumb",
+      "url": "/saql/assets/kettle__matte_basalt__thumb.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 240,
+      "height": 180,
+      "bytes": 25449,
+      "sha256": "5cc2189df2f511e9"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "ivory_ceramic",
+      "viewId": "hero",
+      "url": "/saql/assets/kettle__ivory_ceramic__hero.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 640,
+      "height": 420,
+      "bytes": 92255,
+      "sha256": "e59f91424fd3d4b4"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "ivory_ceramic",
+      "viewId": "detail",
+      "url": "/saql/assets/kettle__ivory_ceramic__detail.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 480,
+      "height": 340,
+      "bytes": 101412,
+      "sha256": "bcb40c82fabbb8be"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "ivory_ceramic",
+      "viewId": "profile",
+      "url": "/saql/assets/kettle__ivory_ceramic__profile.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 480,
+      "height": 340,
+      "bytes": 82957,
+      "sha256": "734adf16ebe89c47"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "ivory_ceramic",
+      "viewId": "thumb",
+      "url": "/saql/assets/kettle__ivory_ceramic__thumb.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 240,
+      "height": 180,
+      "bytes": 27581,
+      "sha256": "52dfcdd40ab97fe0"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "cobalt_anodized",
+      "viewId": "hero",
+      "url": "/saql/assets/kettle__cobalt_anodized__hero.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 640,
+      "height": 420,
+      "bytes": 100975,
+      "sha256": "554ccd6474c893dd"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "cobalt_anodized",
+      "viewId": "detail",
+      "url": "/saql/assets/kettle__cobalt_anodized__detail.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 480,
+      "height": 340,
+      "bytes": 111972,
+      "sha256": "55f71496c36e0c96"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "cobalt_anodized",
+      "viewId": "profile",
+      "url": "/saql/assets/kettle__cobalt_anodized__profile.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 480,
+      "height": 340,
+      "bytes": 90259,
+      "sha256": "7d9ba59d37ff8197"
+    },
+    {
+      "productId": "kettle",
+      "finishId": "cobalt_anodized",
+      "viewId": "thumb",
+      "url": "/saql/assets/kettle__cobalt_anodized__thumb.png",
+      "source": "saql/product.cpp::kettle",
+      "width": 240,
+      "height": 180,
+      "bytes": 31117,
+      "sha256": "76e69040e0e95b1f"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "graphite_gold",
+      "viewId": "hero",
+      "url": "/saql/assets/speaker__graphite_gold__hero.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 640,
+      "height": 420,
+      "bytes": 94528,
+      "sha256": "fb91d5fb938ab483"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "graphite_gold",
+      "viewId": "detail",
+      "url": "/saql/assets/speaker__graphite_gold__detail.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 480,
+      "height": 340,
+      "bytes": 114422,
+      "sha256": "0f5dcf2340d8ad61"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "graphite_gold",
+      "viewId": "profile",
+      "url": "/saql/assets/speaker__graphite_gold__profile.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 480,
+      "height": 340,
+      "bytes": 47351,
+      "sha256": "fa4cfbfb5043ebbb"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "graphite_gold",
+      "viewId": "thumb",
+      "url": "/saql/assets/speaker__graphite_gold__thumb.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 240,
+      "height": 180,
+      "bytes": 26457,
+      "sha256": "57eb167c9396bc8f"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "silver_studio",
+      "viewId": "hero",
+      "url": "/saql/assets/speaker__silver_studio__hero.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 640,
+      "height": 420,
+      "bytes": 86360,
+      "sha256": "7026cc883c9c7073"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "silver_studio",
+      "viewId": "detail",
+      "url": "/saql/assets/speaker__silver_studio__detail.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 480,
+      "height": 340,
+      "bytes": 124793,
+      "sha256": "6e17943a7312f3cd"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "silver_studio",
+      "viewId": "profile",
+      "url": "/saql/assets/speaker__silver_studio__profile.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 480,
+      "height": 340,
+      "bytes": 59778,
+      "sha256": "ec33511731afba0a"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "silver_studio",
+      "viewId": "thumb",
+      "url": "/saql/assets/speaker__silver_studio__thumb.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 240,
+      "height": 180,
+      "bytes": 23668,
+      "sha256": "fdc6af349ea59be9"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "terracotta_noir",
+      "viewId": "hero",
+      "url": "/saql/assets/speaker__terracotta_noir__hero.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 640,
+      "height": 420,
+      "bytes": 110155,
+      "sha256": "9cb99af0408daa37"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "terracotta_noir",
+      "viewId": "detail",
+      "url": "/saql/assets/speaker__terracotta_noir__detail.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 480,
+      "height": 340,
+      "bytes": 143437,
+      "sha256": "a9c1f32322e6a9ab"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "terracotta_noir",
+      "viewId": "profile",
+      "url": "/saql/assets/speaker__terracotta_noir__profile.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 480,
+      "height": 340,
+      "bytes": 72470,
+      "sha256": "72c8b25643c73314"
+    },
+    {
+      "productId": "speaker",
+      "finishId": "terracotta_noir",
+      "viewId": "thumb",
+      "url": "/saql/assets/speaker__terracotta_noir__thumb.png",
+      "source": "saql/product.cpp::speaker",
+      "width": 240,
+      "height": 180,
+      "bytes": 30074,
+      "sha256": "17785961564358cf"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "amber_obsidian",
+      "viewId": "hero",
+      "url": "/saql/assets/flacon__amber_obsidian__hero.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 640,
+      "height": 420,
+      "bytes": 64721,
+      "sha256": "33210937915679c3"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "amber_obsidian",
+      "viewId": "detail",
+      "url": "/saql/assets/flacon__amber_obsidian__detail.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 480,
+      "height": 340,
+      "bytes": 76173,
+      "sha256": "5ffb35ab910e6226"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "amber_obsidian",
+      "viewId": "profile",
+      "url": "/saql/assets/flacon__amber_obsidian__profile.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 480,
+      "height": 340,
+      "bytes": 69243,
+      "sha256": "bb38a288a81d83b0"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "amber_obsidian",
+      "viewId": "thumb",
+      "url": "/saql/assets/flacon__amber_obsidian__thumb.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 240,
+      "height": 180,
+      "bytes": 20809,
+      "sha256": "baf3540c33392d85"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "glacier_chrome",
+      "viewId": "hero",
+      "url": "/saql/assets/flacon__glacier_chrome__hero.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 640,
+      "height": 420,
+      "bytes": 92742,
+      "sha256": "6530da869f17a705"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "glacier_chrome",
+      "viewId": "detail",
+      "url": "/saql/assets/flacon__glacier_chrome__detail.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 480,
+      "height": 340,
+      "bytes": 104318,
+      "sha256": "348e8189edb78abe"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "glacier_chrome",
+      "viewId": "profile",
+      "url": "/saql/assets/flacon__glacier_chrome__profile.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 480,
+      "height": 340,
+      "bytes": 85782,
+      "sha256": "0862cc58e6605bd3"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "glacier_chrome",
+      "viewId": "thumb",
+      "url": "/saql/assets/flacon__glacier_chrome__thumb.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 240,
+      "height": 180,
+      "bytes": 28716,
+      "sha256": "e6be06e1cdec438d"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "rose_bronze",
+      "viewId": "hero",
+      "url": "/saql/assets/flacon__rose_bronze__hero.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 640,
+      "height": 420,
+      "bytes": 85774,
+      "sha256": "a4aab7737bf18a1c"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "rose_bronze",
+      "viewId": "detail",
+      "url": "/saql/assets/flacon__rose_bronze__detail.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 480,
+      "height": 340,
+      "bytes": 97832,
+      "sha256": "885ccdff5335fd0a"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "rose_bronze",
+      "viewId": "profile",
+      "url": "/saql/assets/flacon__rose_bronze__profile.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 480,
+      "height": 340,
+      "bytes": 81918,
+      "sha256": "03dc8de0188adb47"
+    },
+    {
+      "productId": "flacon",
+      "finishId": "rose_bronze",
+      "viewId": "thumb",
+      "url": "/saql/assets/flacon__rose_bronze__thumb.png",
+      "source": "saql/product.cpp::flacon",
+      "width": 240,
+      "height": 180,
+      "bytes": 26713,
+      "sha256": "ac5035e89b925817"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "obsidian_brass",
+      "viewId": "hero",
+      "url": "/saql/assets/lamp__obsidian_brass__hero.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 640,
+      "height": 420,
+      "bytes": 68680,
+      "sha256": "d7677717a28116c3"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "obsidian_brass",
+      "viewId": "detail",
+      "url": "/saql/assets/lamp__obsidian_brass__detail.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 480,
+      "height": 340,
+      "bytes": 80744,
+      "sha256": "7b056c7ffaa308ea"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "obsidian_brass",
+      "viewId": "profile",
+      "url": "/saql/assets/lamp__obsidian_brass__profile.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 480,
+      "height": 340,
+      "bytes": 55984,
+      "sha256": "d7196213b38a24d3"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "obsidian_brass",
+      "viewId": "thumb",
+      "url": "/saql/assets/lamp__obsidian_brass__thumb.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 240,
+      "height": 180,
+      "bytes": 20936,
+      "sha256": "ae13685e4849e842"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "linen_bronze",
+      "viewId": "hero",
+      "url": "/saql/assets/lamp__linen_bronze__hero.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 640,
+      "height": 420,
+      "bytes": 69386,
+      "sha256": "b604d8a8d31596e7"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "linen_bronze",
+      "viewId": "detail",
+      "url": "/saql/assets/lamp__linen_bronze__detail.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 480,
+      "height": 340,
+      "bytes": 80740,
+      "sha256": "3e0dbc70a5708bfa"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "linen_bronze",
+      "viewId": "profile",
+      "url": "/saql/assets/lamp__linen_bronze__profile.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 480,
+      "height": 340,
+      "bytes": 53965,
+      "sha256": "5934e6b4278c857a"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "linen_bronze",
+      "viewId": "thumb",
+      "url": "/saql/assets/lamp__linen_bronze__thumb.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 240,
+      "height": 180,
+      "bytes": 20338,
+      "sha256": "1630bb87b6566fa9"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "forest_gold",
+      "viewId": "hero",
+      "url": "/saql/assets/lamp__forest_gold__hero.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 640,
+      "height": 420,
+      "bytes": 85133,
+      "sha256": "edbc6b74305be666"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "forest_gold",
+      "viewId": "detail",
+      "url": "/saql/assets/lamp__forest_gold__detail.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 480,
+      "height": 340,
+      "bytes": 100014,
+      "sha256": "9a0a7f9701cc54cb"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "forest_gold",
+      "viewId": "profile",
+      "url": "/saql/assets/lamp__forest_gold__profile.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 480,
+      "height": 340,
+      "bytes": 68895,
+      "sha256": "390ae05173d1ee70"
+    },
+    {
+      "productId": "lamp",
+      "finishId": "forest_gold",
+      "viewId": "thumb",
+      "url": "/saql/assets/lamp__forest_gold__thumb.png",
+      "source": "saql/product.cpp::lamp",
+      "width": 240,
+      "height": 180,
+      "bytes": 25027,
+      "sha256": "025b0716c41e86f2"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "tortoise_gold",
+      "viewId": "hero",
+      "url": "/saql/assets/eyewear__tortoise_gold__hero.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 640,
+      "height": 420,
+      "bytes": 64296,
+      "sha256": "6e2a6a9b4611b4fe"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "tortoise_gold",
+      "viewId": "detail",
+      "url": "/saql/assets/eyewear__tortoise_gold__detail.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 480,
+      "height": 340,
+      "bytes": 63426,
+      "sha256": "8dcda0c20765609e"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "tortoise_gold",
+      "viewId": "profile",
+      "url": "/saql/assets/eyewear__tortoise_gold__profile.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 480,
+      "height": 340,
+      "bytes": 46331,
+      "sha256": "04ad7e83fbfaaf22"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "tortoise_gold",
+      "viewId": "thumb",
+      "url": "/saql/assets/eyewear__tortoise_gold__thumb.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 240,
+      "height": 180,
+      "bytes": 20537,
+      "sha256": "edecaf9658049af3"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "matte_slate",
+      "viewId": "hero",
+      "url": "/saql/assets/eyewear__matte_slate__hero.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 640,
+      "height": 420,
+      "bytes": 72152,
+      "sha256": "4641de48044dcaf3"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "matte_slate",
+      "viewId": "detail",
+      "url": "/saql/assets/eyewear__matte_slate__detail.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 480,
+      "height": 340,
+      "bytes": 69986,
+      "sha256": "fb38043a4cf54483"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "matte_slate",
+      "viewId": "profile",
+      "url": "/saql/assets/eyewear__matte_slate__profile.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 480,
+      "height": 340,
+      "bytes": 49351,
+      "sha256": "69da388ba632ccec"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "matte_slate",
+      "viewId": "thumb",
+      "url": "/saql/assets/eyewear__matte_slate__thumb.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 240,
+      "height": 180,
+      "bytes": 22981,
+      "sha256": "e26364144966f486"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "crystal_sand",
+      "viewId": "hero",
+      "url": "/saql/assets/eyewear__crystal_sand__hero.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 640,
+      "height": 420,
+      "bytes": 77809,
+      "sha256": "bf5bfd29cca9db62"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "crystal_sand",
+      "viewId": "detail",
+      "url": "/saql/assets/eyewear__crystal_sand__detail.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 480,
+      "height": 340,
+      "bytes": 80280,
+      "sha256": "389fe742d107095a"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "crystal_sand",
+      "viewId": "profile",
+      "url": "/saql/assets/eyewear__crystal_sand__profile.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 480,
+      "height": 340,
+      "bytes": 52251,
+      "sha256": "29fb5604d96990f6"
+    },
+    {
+      "productId": "eyewear",
+      "finishId": "crystal_sand",
+      "viewId": "thumb",
+      "url": "/saql/assets/eyewear__crystal_sand__thumb.png",
+      "source": "saql/product.cpp::eyewear",
+      "width": 240,
+      "height": 180,
+      "bytes": 23943,
+      "sha256": "d0882c6a40073924"
+    }
+  ]
+}
