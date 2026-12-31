@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 180" width="820" height="180" role="img" aria-label="RustCanvas Studio — Saql C++17 Atelier">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 180" width="820" height="180" role="img" aria-label="RustCanvas Studio">
   <defs>
     <linearGradient id="bn-bg" x1="0" y1="0" x2="820" y2="180" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B0E14"/>
@@ -8,7 +8,7 @@
     <linearGradient id="bn-stroke" x1="0" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.55"/>
       <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#E5B85C" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
     </linearGradient>
     <linearGradient id="bn-top" x1="62" y1="38" x2="132" y2="74" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FCD34D"/>
@@ -60,24 +60,24 @@
     RustCanvas <tspan fill="#F59E0B">Studio</tspan>
   </text>
   <text x="186" y="106" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#94A3B8">
-    3D Generative Canvas · Saql C++17 PBR Engine · Interactive WebGL 2 Storefronts
+    3D Generative Canvas · Node Graph · MCP Agent · Rust &amp; Three.js Workspace
   </text>
 
   <!-- Badges -->
   <g transform="translate(186, 122)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
-    <rect x="0" y="0" width="80" height="24" rx="6" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.45"/>
-    <text x="40" y="16" text-anchor="middle" fill="#FCD34D">C++17 PBR</text>
+    <rect x="0" y="0" width="98" height="24" rx="6" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="49" y="16" text-anchor="middle" fill="#6EE7B7">Rust + wgpu</text>
 
-    <rect x="90" y="0" width="82" height="24" rx="6" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45"/>
-    <text x="131" y="16" text-anchor="middle" fill="#7DD3FC">WebGL 2</text>
+    <rect x="108" y="0" width="84" height="24" rx="6" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="150" y="16" text-anchor="middle" fill="#7DD3FC">Three.js</text>
 
-    <rect x="182" y="0" width="76" height="24" rx="6" fill="#E5B85C" fill-opacity="0.14" stroke="#E5B85C" stroke-opacity="0.45"/>
-    <text x="220" y="16" text-anchor="middle" fill="#FDE68A">React 19</text>
+    <rect x="202" y="0" width="76" height="24" rx="6" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="240" y="16" text-anchor="middle" fill="#FCD34D">React 19</text>
 
-    <rect x="268" y="0" width="102" height="24" rx="6" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.45"/>
-    <text x="319" y="16" text-anchor="middle" fill="#6EE7B7">Rust + wgpu</text>
+    <rect x="288" y="0" width="86" height="24" rx="6" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="331" y="16" text-anchor="middle" fill="#C7D2FE">MCP Agent</text>
 
-    <rect x="380" y="0" width="212" height="24" rx="6" fill="#1E293B" stroke="#475569" stroke-opacity="0.6"/>
-    <text x="486" y="16" text-anchor="middle" fill="#E2E8F0">developed by slimani salim</text>
+    <rect x="384" y="0" width="212" height="24" rx="6" fill="#1E293B" stroke="#475569" stroke-opacity="0.6"/>
+    <text x="490" y="16" text-anchor="middle" fill="#E2E8F0">developed by slimani salim</text>
   </g>
 </svg>
