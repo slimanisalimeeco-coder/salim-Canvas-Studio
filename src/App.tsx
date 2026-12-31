@@ -2730,16 +2730,23 @@ export default function App() {
     <div className="flex flex-col h-screen w-screen overflow-hidden bg-[#0B0E14] text-slate-100">
       {/* Strict 3-Zone Top Navigation Bar */}
       <header className="flex items-center justify-between gap-8 px-6 py-3 border-b border-slate-800/90 bg-[#0F131C] shrink-0">
-        {/* Zone 1: Single-line Brand Wordmark */}
+        {/* Zone 1: Brand Logo & Wordmark */}
         <a
           href="#top"
           onClick={(e) => {
             e.preventDefault();
             setActiveTab("studio");
           }}
-          className="text-base font-bold tracking-tight text-slate-100 whitespace-nowrap shrink-0 font-display"
+          className="flex items-center gap-2.5 text-base font-bold tracking-tight text-slate-100 whitespace-nowrap shrink-0 font-display group"
         >
-          RustCanvas
+          <img
+            src="/logo.svg"
+            alt="RustCanvas Studio logo"
+            className="w-7 h-7 rounded-lg shrink-0 shadow-sm ring-1 ring-white/10 group-hover:ring-amber-400/50 transition-all"
+          />
+          <span>
+            RustCanvas <span className="text-amber-400 font-semibold">Studio</span>
+          </span>
         </a>
 
         {/* Zone 2: 4 Single-line Navigation Links */}
@@ -4075,6 +4082,19 @@ export default function App() {
           onOpenStudio={handleOpenStudioFromHelp}
         />
       )}
+
+      {/* Subtle Brand Attribution Footer */}
+      <footer className="h-7 shrink-0 px-5 border-t border-slate-800/80 bg-[#0B0E14] flex items-center justify-between text-[11px] text-slate-500">
+        <div className="flex items-center gap-2">
+          <img src="/logo.svg" alt="" className="w-3.5 h-3.5 rounded-[3px] opacity-85" />
+          <span className="font-medium text-slate-400">RustCanvas Studio</span>
+          <span className="hidden sm:inline text-slate-600">·</span>
+          <span className="hidden sm:inline">Saql C++17 Atelier</span>
+        </div>
+        <div className="font-mono tracking-wide text-slate-400">
+          developed by <span className="text-amber-400/90 font-semibold">slimani salim</span>
+        </div>
+      </footer>
     </div>
   );
 }

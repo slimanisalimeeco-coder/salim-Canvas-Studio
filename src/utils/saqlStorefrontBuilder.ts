@@ -1334,7 +1334,7 @@ export function buildStandaloneStorefrontHtml(opts: {
     </section>
   </main>
 
-  <footer>${escapeHtml(config.brandName)} · ${escapeHtml(config.freeShippingLabel)} · ${escapeHtml(config.warrantyLabel)} · ${labels.footerNote}</footer>
+  <footer>${escapeHtml(config.brandName)} · ${escapeHtml(config.freeShippingLabel)} · ${escapeHtml(config.warrantyLabel)} · ${labels.footerNote} · developed by slimani salim</footer>
 
   <div class="overlay" id="overlay"></div>
   <aside class="drawer" id="drawer" aria-label="${labels.navBag}">

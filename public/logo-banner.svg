@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 180" width="820" height="180" role="img" aria-label="RustCanvas Studio — Saql C++17 Atelier">
+  <defs>
+    <linearGradient id="bn-bg" x1="0" y1="0" x2="820" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="50%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0C1018"/>
+    </linearGradient>
+    <linearGradient id="bn-stroke" x1="0" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E5B85C" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="bn-top" x1="62" y1="38" x2="132" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="bn-left" x1="58" y1="62" x2="98" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="bn-right" x1="98" y1="66" x2="138" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="bn-glow" cx="100" cy="90" r="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bn-glow2" cx="720" cy="90" r="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="178" rx="18" fill="url(#bn-bg)" stroke="url(#bn-stroke)" stroke-width="1.5"/>
+  <circle cx="100" cy="90" r="95" fill="url(#bn-glow)"/>
+  <circle cx="720" cy="90" r="160" fill="url(#bn-glow2)"/>
+
+  <!-- Subtle CAD Grid Lines -->
+  <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="180"/>
+    <line x1="360" y1="0" x2="360" y2="180"/>
+    <line x1="520" y1="0" x2="520" y2="180"/>
+    <line x1="680" y1="0" x2="680" y2="180"/>
+    <line x1="0" y1="60" x2="820" y2="60"/>
+    <line x1="0" y1="120" x2="820" y2="120"/>
+  </g>
+
+  <!-- Emblem Card -->
+  <rect x="44" y="34" width="112" height="112" rx="26" fill="#131823" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.8"/>
+  <polygon points="100,52 134,72 100,92 66,72" fill="url(#bn-top)"/>
+  <polygon points="66,72 100,92 100,128 66,108" fill="url(#bn-left)"/>
+  <polygon points="134,72 134,108 100,128 100,92" fill="url(#bn-right)"/>
+  <polygon points="100,62 119,73 100,84 81,73" fill="#FFFBEB" fill-opacity="0.34"/>
+  <polyline points="66,72 100,92 134,72" fill="none" stroke="#FFFBEB" stroke-width="2" stroke-opacity="0.65" stroke-linejoin="round"/>
+  <circle cx="100" cy="92" r="4" fill="#FFFBEB"/>
+
+  <!-- Typography -->
+  <text x="184" y="76" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">
+    RustCanvas <tspan fill="#F59E0B">Studio</tspan>
+  </text>
+  <text x="186" y="106" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#94A3B8">
+    3D Generative Canvas · Saql C++17 PBR Engine · Interactive WebGL 2 Storefronts
+  </text>
+
+  <!-- Badges -->
+  <g transform="translate(186, 122)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="80" height="24" rx="6" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="40" y="16" text-anchor="middle" fill="#FCD34D">C++17 PBR</text>
+
+    <rect x="90" y="0" width="82" height="24" rx="6" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="131" y="16" text-anchor="middle" fill="#7DD3FC">WebGL 2</text>
+
+    <rect x="182" y="0" width="76" height="24" rx="6" fill="#E5B85C" fill-opacity="0.14" stroke="#E5B85C" stroke-opacity="0.45"/>
+    <text x="220" y="16" text-anchor="middle" fill="#FDE68A">React 19</text>
+
+    <rect x="268" y="0" width="102" height="24" rx="6" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="319" y="16" text-anchor="middle" fill="#6EE7B7">Rust + wgpu</text>
+
+    <rect x="380" y="0" width="212" height="24" rx="6" fill="#1E293B" stroke="#475569" stroke-opacity="0.6"/>
+    <text x="486" y="16" text-anchor="middle" fill="#E2E8F0">developed by slimani salim</text>
+  </g>
+</svg>

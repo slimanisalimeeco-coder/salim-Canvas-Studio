@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Saql Atelier logo">
+  <defs>
+    <linearGradient id="sq-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1911"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+    <linearGradient id="sq-gold" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#E5B85C"/>
+      <stop offset="100%" stop-color="#B47A20"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#sq-bg)" stroke="#E5B85C" stroke-opacity="0.65" stroke-width="2"/>
+  <!-- Faceted Polish Gem (Saql = Polishing / Faceting) -->
+  <polygon points="32,11 50,26 32,53 14,26" fill="none" stroke="url(#sq-gold)" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="32,11 41,26 32,53 23,26" fill="#E5B85C" fill-opacity="0.22"/>
+  <polyline points="14,26 32,21 50,26" fill="none" stroke="#FDE68A" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="14" y1="26" x2="50" y2="26" stroke="#E5B85C" stroke-width="1.8"/>
+  <circle cx="32" cy="21" r="2" fill="#FFFBEB"/>
+</svg>

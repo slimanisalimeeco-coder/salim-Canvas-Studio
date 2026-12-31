@@ -892,11 +892,13 @@ export const SaqlStudioModal: React.FC<SaqlStudioModalProps> = ({
     <div dir={isAr ? "rtl" : "ltr"} className="fixed inset-0 z-50 flex flex-col bg-[#08090C] text-[#F4F4F0] overflow-hidden">
       {/* 3-Zone Architectural Top Bar */}
       <header className="h-14 shrink-0 px-5 border-b border-white/[0.08] bg-[#0D0F14]/95 backdrop-blur-md flex items-center justify-between gap-6">
-        {/* Zone 1: Clean Brand Wordmark */}
+        {/* Zone 1: Clean Brand Logo & Wordmark */}
         <div className="flex items-center gap-2.5 whitespace-nowrap shrink-0">
-          <div className="w-7 h-7 rounded-lg bg-[#E5B85C] flex items-center justify-center text-[#0A0B0E] font-black text-xs shrink-0">
-            ص
-          </div>
+          <img
+            src="/logo-saql.svg"
+            alt="Saql Atelier logo"
+            className="w-7 h-7 rounded-lg shrink-0 ring-1 ring-[#E5B85C]/30"
+          />
           <span className="text-sm font-black tracking-tight">{tr("صَقْل", "Saql Atelier")}</span>
         </div>
 
@@ -1541,6 +1543,15 @@ export const SaqlStudioModal: React.FC<SaqlStudioModalProps> = ({
           )}
         </main>
       </div>
+      <footer className="h-7 shrink-0 px-5 border-t border-white/[0.08] bg-[#0B0D12] flex items-center justify-between text-[11px] text-zinc-500">
+        <div className="flex items-center gap-2">
+          <img src="/logo-saql.svg" alt="" className="w-3.5 h-3.5 rounded-[3px] opacity-85" />
+          <span className="font-medium text-zinc-400">Saql Atelier · C++17 & WebGL 2</span>
+        </div>
+        <div className="font-mono tracking-wide text-zinc-400">
+          developed by <span className="text-[#E5B85C] font-semibold">slimani salim</span>
+        </div>
+      </footer>
     </div>
   );
 };
